@@ -4,8 +4,11 @@
 notable files:
 
 config/scenario.xml
+
 xml/bases.xml
-xml/networks.xml 
+
+xml/networks.xml
+
 xml/services.xml
 
 
@@ -15,7 +18,6 @@ xml/services.xml
 Main configuration file for SecGen. Here is where the user specifiees which _systems_ they want to generate, what _vulnerabilities_ each system has, any secure _services_ running and any _network_ declarations.
 
 ### Schema example
-
 
 	<systems>
 		<system>
@@ -36,31 +38,31 @@ Main configuration file for SecGen. Here is where the user specifiees which _sys
 	</systems>
 
 
-the <system> tag has the following attributes:
-<system
-	id = ""  		// user-defined name for the system
-	os = "" 		// operating system
-	basebox = "" >	// the bases.xml entry to base the box e.g. 'puppettest'
+the `<system>` tag has the following attributes:
+    <system
+	    id = ""  		// user-defined name for the system
+   	    os = "" 		// operating system
+	    basebox = "">	// the bases.xml entry to base the box e.g. 'puppettest'
 
 
-the <vulnerability> tag has the following attributes:
+the `<vulnerability>` tag has the following attributes:
 
-<vulnerability
-	privilege = ""  // user access privelege level e.g. user, root
-	access = "" 	// access type e.g. remote
-	type = ""		// type of vulnerability e.g. ftp, nfs
-	cve = "" >		// associated cve number
+    <vulnerability
+	    privilege = ""  // user access privelege level e.g. user, root
+	    access = "" 	// access type e.g. remote
+	    type = ""		// type of vulnerability e.g. ftp, nfs
+ 	    cve = "">		// associated cve number
 
 
-the <service> tag has the followign attributes:
-<service
-	type = "" > 	// e.g. ftp, www, smb
+the `<service>` tag has the following attributes:
+    <service
+	    type = ""> 	// e.g. ftp, www, smb
 
-the <network> tag has the following attributes
+the `<network>` tag has the following attributes
 
-<network
-	name = ""		// network name, based on those defined in networks.xml
-	range = "" >	// ip range (e.g. range="172.16.0.0")
+    <network
+    	    name = ""		// network name, based on those defined in networks.xml
+	    range = "" >	// ip range (e.g. range="172.16.0.0")
 
 
 ## xml/
