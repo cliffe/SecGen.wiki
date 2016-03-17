@@ -5,4 +5,4 @@ Welcome to the SecGen wiki!
 
 ##SecGen development guides
 
-[Create a SecGen module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-module-from-an-existing-Puppet-module.)
+[Create a SecGen Service Module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-module-from-an-existing-Puppet-module.)
