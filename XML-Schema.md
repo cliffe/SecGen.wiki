@@ -16,23 +16,24 @@ Main configuration file for SecGen. Here is where the user specifiees which _sys
 
 ### Schema example
 
-<systems>
-	<system>
-		<vulnerabilities>
-			<vulnerability></vulnerability>
-			<vulnerability></vulnerability>
-			...
-		</vulnerabilities>
-		<services>
-			<service></service>
-			...
-		</services>
-		<networks>
-			<network></network>
-			...
-		</networks>
-	</system>
-</systems>
+
+	<systems>
+		<system>
+			<vulnerabilities>
+				<vulnerability></vulnerability>
+				<vulnerability></vulnerability>
+				...
+			</vulnerabilities>
+			<services>
+				<service></service>
+				...
+			</services>
+			<networks>
+				<network></network>
+				...
+			</networks>
+		</system>
+	</systems>
 
 
 the <system> tag has the following attributes:
