@@ -5,6 +5,8 @@ notable files:
 
 config/scenario.xml
 
+modules/.../secgen_metadata.xml
+
 xml/bases.xml
 
 xml/networks.xml
@@ -48,7 +50,7 @@ the `<system>` tag has the following attributes:
 the `<vulnerability>` tag has the following attributes:
 
     <vulnerability
-	    privilege = ""  // user access privelege level e.g. user, root
+	    privilege = ""      // user access privelege level e.g. user, root
 	    access = "" 	// access type e.g. remote
 	    type = ""		// type of vulnerability e.g. ftp, nfs
  	    cve = "">		// associated cve number
@@ -64,6 +66,23 @@ the `<network>` tag has the following attributes
     	    name = ""           // network name, based on those defined in networks.xml
 	    range = "">        // ip range (e.g. range="172.16.0.0")
 
+
+## secgen_metadata.xml
+
+### Description
+
+Vulnerabilities and Services each have their own secgen_metadata.xml files, which contain metadata information about the vulnerability/service puppet modules, files and scripts associated with the module.
+
+### Schema Example
+
+    <vulnerability
+        type="misc"           // type of vulnerability, should correspond to the directory (e.g. ftp in  modules/vulnerabilities/unix/ftp)
+        cve=""                
+        privilege=""          // privilege level e.g. user, root
+        access="remote"       // access type e.g. remote
+        details=""            // Contains misc detail information about the vulnerability
+        platform=""           // operating system e.g. unix
+        name="">              // should correspond to the name of the vulnerability + path (e.g. distcc_exec)
 
 ## xml/
 
