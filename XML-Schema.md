@@ -53,8 +53,16 @@ the `<vulnerability>` tag has the following attributes:
 	    privilege = ""      // user access privelege level e.g. user, root
 	    access = "" 	// access type e.g. remote
 	    type = ""		// type of vulnerability e.g. ftp, nfs
- 	    cve = "">		// associated cve number
+ 	    cve = ""		// associated cve number
+            difficulty = ""     // easy, medium or hard
+            cvss_score = "">    // cvss score, filter by none, low, medium, high or critical
 
+cvss score brackets are based on:
+None	    0.0
+Low	    0.1 - 3.9
+Medium	    4.0 - 6.9
+High	    7.0 - 8.9
+Critical    9.0 - 10.0
 
 the `<service>` tag has the following attributes:
     <service
@@ -85,7 +93,7 @@ Vulnerabilities and Services each have their own secgen_metadata.xml files, whic
         name=""               // should correspond to the name of the vulnerability + path (e.g. distcc_exec)
         msf_module=""         // associated metasploit framework module path
         difficulty=""         // difficulty of exploitation; easy, medium or hard
-        CVSS_score=""         // common vulnerability scoring system score 
+        cvss_score=""         // common vulnerability scoring system score  
         vector_string=""      // vector string which the cvss score is based upon
 
 [common vulnerability scoring system](https://nvd.nist.gov/cvss.cfm)
