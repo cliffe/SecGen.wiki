@@ -85,8 +85,11 @@ Vulnerabilities and Services each have their own secgen_metadata.xml files, whic
         name=""               // should correspond to the name of the vulnerability + path (e.g. distcc_exec)
         msf_module=""         // associated metasploit framework module path
         difficulty=""         // difficulty of exploitation; easy, medium or hard
-        CVSS_score=""         // [common vulnerability scoring system](https://nvd.nist.gov/cvss.cfm) score 
-        vector_string=""      // [vector string](https://nvd.nist.gov/CVSS/Vector-v2.aspx) which the cvss score is based upon
+        CVSS_score=""         // common vulnerability scoring system score 
+        vector_string=""      // vector string which the cvss score is based upon
+
+[common vulnerability scoring system](https://nvd.nist.gov/cvss.cfm)
+[vector string](https://nvd.nist.gov/CVSS/Vector-v2.aspx)
 
 ## xml/
 
