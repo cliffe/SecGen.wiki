@@ -1,0 +1,86 @@
+# XML schema description
+
+
+notable files:
+
+config/scenario.xml
+xml/bases.xml
+xml/networks.xml 
+xml/services.xml
+
+
+## Scenario.xml
+
+### Description
+Main configuration file for SecGen. Here is where the user specifiees which _systems_ they want to generate, what _vulnerabilities_ each system has, any secure _services_ running and any _network_ declarations.
+
+### Schema example
+
+<systems>
+	<system>
+		<vulnerabilities>
+			<vulnerability></vulnerability>
+			<vulnerability></vulnerability>
+			...
+		</vulnerabilities>
+		<services>
+			<service></service>
+			...
+		</services>
+		<networks>
+			<network></network>
+			...
+		</networks>
+	</system>
+</systems>
+
+
+the <system> tag has the following attributes:
+<system
+	id = ""  		// user-defined name for the system
+	os = "" 		// operating system
+	basebox = "" >	// the bases.xml entry to base the box e.g. 'puppettest'
+
+
+the <vulnerability> tag has the following attributes:
+
+<vulnerability
+	privilege = ""  // user access privelege level e.g. user, root
+	access = "" 	// access type e.g. remote
+	type = ""		// type of vulnerability e.g. ftp, nfs
+	cve = "" >		// associated cve number
+
+
+the <service> tag has the followign attributes:
+<service
+	type = "" > 	// e.g. ftp, www, smb
+
+the <network> tag has the following attributes
+
+<network
+	name = ""		// network name, based on those defined in networks.xml
+	range = "" >	// ip range (e.g. range="172.16.0.0")
+
+
+## xml/
+
+### Description
+
+The xml definitions for base boxes, network configurations, services and vulnerabilities are found here.
+
+	### Bases.xml
+
+	<bases>
+		<base name = ""
+			  os = ""
+			  distro = ""
+			  url = ""
+			  vagrantbase = "" >
+	</bases>
+
+	### Networks.xml
+
+	<networks>
+		<network name = ""
+				 range = "" >
+	</networks>
