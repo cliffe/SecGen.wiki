@@ -61,8 +61,8 @@ the `<service>` tag has the following attributes:
 the `<network>` tag has the following attributes
 
     <network
-    	    name = ""		// network name, based on those defined in networks.xml
-	    range = "" >	// ip range (e.g. range="172.16.0.0")
+    	    name = ""           // network name, based on those defined in networks.xml
+	    range = "">        // ip range (e.g. range="172.16.0.0")
 
 
 ## xml/
@@ -78,12 +78,12 @@ The xml definitions for base boxes, network configurations, services and vulnera
 			  os = ""
 			  distro = ""
 			  url = ""
-			  vagrantbase = "" >
+			  vagrantbase = "">
 	</bases>
 
 	### Networks.xml
 
 	<networks>
 		<network name = ""
-				 range = "" >
+		range = "">
 	</networks>
