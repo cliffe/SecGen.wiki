@@ -63,8 +63,8 @@ the `<service>` tag has the following attributes:
 the `<network>` tag has the following attributes
 
     <network
-    	    name = ""           // network name, based on those defined in networks.xml
-	    range = "">        // ip range (e.g. range="172.16.0.0")
+        name = ""           // network name, based on those defined in networks.xml
+        range = "">        // ip range (e.g. range="172.16.0.0")
 
 
 ## secgen_metadata.xml
@@ -104,5 +104,5 @@ The xml definitions for base boxes, network configurations, services and vulnera
 
 	<networks>
 		<network name = ""
-		range = "">
+		         range = "">
 	</networks>
