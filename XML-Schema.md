@@ -89,6 +89,7 @@ Vulnerabilities and Services each have their own secgen_metadata.xml files, whic
         vector_string=""      // vector string which the cvss score is based upon
 
 [common vulnerability scoring system](https://nvd.nist.gov/cvss.cfm)
+
 [vector string](https://nvd.nist.gov/CVSS/Vector-v2.aspx)
 
 ## xml/
@@ -101,10 +102,10 @@ The xml definitions for base boxes, network configurations, services and vulnera
 
 	<bases>
 		<base name = ""
-			  os = ""
-			  distro = ""
-			  url = ""
-			  vagrantbase = "">
+		      os = ""
+		      distro = ""
+		      url = ""
+		      vagrantbase = "">
 	</bases>
 
 	### Networks.xml
