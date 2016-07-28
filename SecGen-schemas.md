@@ -12,7 +12,7 @@ All schemas can be found under the directory SecGen/lib/schemas/.
 ## What do the schemas actually do?
 Each schema ensures all secgen_metadata.xml files and scenario files have a valid structure with valid values.
 
-The base schema
+### The base schema
 The base_metadata_schema.xsd schema controls the base tag.
 The options for the base tag are
 
@@ -59,7 +59,7 @@ Tag			Attributes				values
 
 In other words
 
-Bases
+## Bases
 Minimal secgen_metadata.xml
 `<?xml version="1.0"?>`
 
@@ -161,50 +161,50 @@ Minimal network secgen_metadata.xml module
 
 
 Services secgen_metadata.xml
-`<?xml version="1.0"?>`
-`<service xmlns="http://www.github/cliffe/SecGen/service"`
+    `<?xml version="1.0"?>`
+    `<service xmlns="http://www.github/cliffe/SecGen/service"`
          `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
          `xsi:schemaLocation="http://www.github/cliffe/SecGen/service">`
-`<name>””</name>`
-`<author>””</author>`
-`<module_license>MIT // Apache v2</module_license>`
-`<description>””</description>`
-`<type>””</type>`
-`<platform>linux // unix // windows</platform>`
+    `<name>””</name>`
+    `<author>””</author>`
+    `<module_license>MIT // Apache v2</module_license>`
+    `<description>””</description>`
+    `<type>””</type>`
+    `<platform>linux // unix // windows</platform>`
   
-`<!--optional details-->`
-`<reference>””</reference>`
-`<software_name>””</software_name>`
-`<software_license>””</software_license>`
-`<!--Conflicts ensure no duplicate software installations-->`
-`<software_name>””</software_name>`
-`<conflict>`
-`<module_path>””</module_path>`
-`<name>””</name>`
-`<author>””</author>`
-`<module_license>””</module_license>`
-`<description>””</description>`
-`<type>””</type>`
-`<platform>linux // unix // windows</platform>`
-`<reference>””</reference>`
-`<software_name>””</software_name>`
-`<software_license>””</software_licence>`
-`</conflict>`
+    `<!--optional details-->`
+    `<reference>””</reference>`
+    `<software_name>””</software_name>`
+    `<software_license>””</software_license>`
+    `<!--Conflicts ensure no duplicate software installations-->`
+    `<software_name>””</software_name>`
+    `<conflict>`
+    `<module_path>””</module_path>`
+    `<name>””</name>`
+    `<author>””</author>`
+    `<module_license>””</module_license>`
+    `<description>””</description>`
+    `<type>””</type>`
+    `<platform>linux // unix // windows</platform>`
+    `<reference>””</reference>`
+    `<software_name>””</software_name>`
+    `<software_license>””</software_licence>`
+    `</conflict>`
 
-`<!--Requires ensures all prerequisite modules installed-->`
-`<requires>`
-`<module_path>””</module_path>`
-`<name>””</name>`
-`<author>””</author>`
-`<module_license>””</module_licence>`
-`<description>””</description>`
-`<type>””</type>`
-`<platform>linux // unix // windows</platform>`
-`<reference>””</reference>`
-`<software_name>””</software_name>`
-`<software_license>””</software_license>`
-`</requires>`
-`</services>`
+    `<!--Requires ensures all prerequisite modules installed-->`
+    `<requires>`
+    `<module_path>””</module_path>`
+    `<name>””</name>`
+    `<author>””</author>`
+    `<module_license>””</module_licence>`
+    `<description>””</description>`
+    `<type>””</type>`
+    `<platform>linux // unix // windows</platform>`
+    `<reference>””</reference>`
+    `<software_name>””</software_name>`
+    `<software_license>””</software_license>`
+    `</requires>`
+    `</services>`
 
 Vulnerability secgen_metadata.xml
 `<?xml version="1.0"?>`
