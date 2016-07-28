@@ -26,7 +26,7 @@ Welcome to the SecGen wiki!
 [SecGen Schemas - What are they and how to they relate to secgen_metadata.xml and scenario files](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 ### Baseboxes
-[Baseboxes - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Baseboxes/_edit)  
+[Baseboxes - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Baseboxes---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
 [Baseboxes - Importing your first basebox]()  
 [Baseboxes - How can I create custom baseboxes for SecGen]()
 
