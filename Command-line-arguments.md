@@ -1,4 +1,3 @@
-# Command line arguments
 SecGen contains many command line arguments to increase its functionality and to make it more accessible and user friendly.
 ## Simple Usage
 ```
