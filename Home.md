@@ -24,7 +24,7 @@ Welcome to the SecGen wiki!
 
 ### Vagrant
 
-###SecGen development guides
+## SecGen development guides
 
 [Create a SecGen Service Module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-service-module-from-an-existing-Puppet-module)
 
