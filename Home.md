@@ -44,7 +44,7 @@ Welcome to the SecGen wiki!
 [Vulnerabilities - Create your first vulnerability for SecGen]()
 
 ### Puppet
-[Puppet - An Overview of the language and its structure]()
+[Puppet - An Overview of the language and its structure](https://github.com/cliffe/SecGen/wiki/Puppet---An-Overview-of-the-language-and-its-structure)  
 [Puppet - How it is used in SecGen]()
 [Puppet - How to use it to your advantage]()  
 
