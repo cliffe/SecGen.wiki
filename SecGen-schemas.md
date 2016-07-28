@@ -13,52 +13,7 @@ All schemas can be found under the directory SecGen/lib/schemas/.
 Each schema ensures all secgen_metadata.xml files and scenario files have a valid structure with valid values.
 
 ### The base schema
-The base_metadata_schema.xsd schema controls the base tag.
-The options for the base tag are
-
-```
-Tag			Attributes				values
-{Required values}
-<base>			name					any
-			author 					any
-			module_licence			MIT , Apache v2 , GPLv3
-			description				any
-			type					server , desktop , cli
-			platform				any
-			distro					any
-			url					any
-{Optional values}		
-			reference				any
-			software_name			any
-			software_licence			any
-{<!-- cannot co-exist with a system matching ALL of the optionally specified values (can be repeated for OR)-->}
-			conflict				module_path = any
-								name = any
-								author = any
-								module_licence = any	
-								description = any
-								type = any
-								platform = any
-								distro = any
-								url = any
-								vagrantbase = any
-								reference = any
-								software_licence = any
-{<!-- must co-exist with a system matching ALL of the optionally specified values (can be repeated for OR)-->
-<!-- if a scenario does not include one already, the first match (randomly) found will be added-->}		requires				module_path = any
-								name = any
-								author = any
-								module_licence = any	
-								description = any
-								type = any
-								platform = any
-								distro = any
-								url = any
-								vagrantbase = any
-								reference = any
-								software_licence = any
-```
-In other words
+Each schema validates the structure of the corresponding xml tag, e.g. the base_metadata_schema.xsd schema ensures the &lt;base&gt; contains the correct base structure.
 
 ## Bases
 Minimal bases secgen_metadata.xml file
@@ -242,17 +197,17 @@ Minimal vulnerability secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
 <vulnerability xmlns="http://www.github/cliffe/SecGen/vulnerability"
-               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-               xsi:schemaLocation="http://www.github/cliffe/SecGen/vulnerability">
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/vulnerability">
 
-               <name>””</name>
-               <author>””</author>
-               <module_license>MIT // Apache v2</module_license>
-               <description>””</description>
-               <type>””</type>
-               <privilege>information_leakage // user // root</privilege> ←Todo - need to add information leakage to privilege
-               <access>remote // local</access>
-               <platform>linux // unix // windows</platform>
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <privilege>information_leakage // user // root</privilege> ←Todo - Add information leakage to privilege
+         <access>remote // local</access>
+         <platform>linux // unix // windows</platform>
 </vulnerability>
 ```
 
@@ -260,77 +215,77 @@ All values vulnerability secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
 <vulnerability xmlns="http://www.github/cliffe/SecGen/vulnerability"
-               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-               xsi:schemaLocation="http://www.github/cliffe/SecGen/vulnerability">
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/vulnerability">
 
-               <name>””</name>
-               <author>””</author>
-               <module_license>MIT // Apache v2</module_license>
-               <description>””</description>
-               <type>””</type>
-               <privilege>information_leakage // user // root</privilege> ←Todo - need to add information leakage to privilege
-               <access>remote // local</access>
-               <platform>linux // unix // windows</platform>
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <privilege>information_leakage // user // root</privilege> ←Todo - Add information leakage to privilege
+         <access>remote // local</access>
+         <platform>linux // unix // windows</platform>
   
-               <!--optional vulnerability details-->
-               <difficulty>low // medium // high</difficulty>
-               <cve>CVE-[0-9]{4}-[0-9]{1,39}</cve>
-               <cvss_base_score>*.* where * is 0-9</cvss_base_score>
-               <cvss_vector>AV:(L|A|N)/AC:(H|M|L)/Au:(M|S|N)/C:(N|P|C)/I:(N|P|C)/A:(N|P|C)</cvss_vector>
-               <reference>””</reference>
-               <software_name>””</software_name>
-               <software_license>””</software_license>
+         <!--optional vulnerability details-->
+         <difficulty>low // medium // high</difficulty>
+         <cve>CVE-[0-9]{4}-[0-9]{1,39}</cve>
+         <cvss_base_score>*.* where * is 0-9</cvss_base_score>
+         <cvss_vector>AV:(L|A|N)/AC:(H|M|L)/Au:(M|S|N)/C:(N|P|C)/I:(N|P|C)/A:(N|P|C)</cvss_vector>
+         <reference>””</reference>
+         <software_name>””</software_name>
+         <software_license>””</software_license>
 
-               <!--optional breadcrumb (info that is leaked and required to exploit)-->
-               <breadcrumb>””</breadcrumb>
+         <!--optional breadcrumb (info that is leaked and required to exploit)-->
+         <breadcrumb>””</breadcrumb>
 
-               <!--optional hints-->
-               <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
-               <hint>””</hint>
-               <solution>””</solution>
-               <conflict>
-               <module_path>””</module_path>
-               <name>””</name>
-               <author>””</author>
-               <module_license>””</module_license>
-               <description>””</description>
-               <type>””</type>
-               <privilege>user // root</privilege>
-               <access>remote // local</access>
-               <platform>linux // unix // windows</platform> <-- need to add windows to schema
-               <difficulty>low // medium // high</difficulty>
-               <cve>CVE-[0-9]{4}-[0-9]{1,39}</cve>
-               <cvss_base_score>*.* where * is 0-9</cvss_base_score>
-               <cvss_vector>AV:(L|A|N)/AC:(H|M|L)/Au:(M|S|N)/C:(N|P|C)/I:(N|P|C)/A:(N|P|C)</cvss_vector>
-               <reference>””</reference>
-                              <software_name>””</software_name>
-                              <software_license>””</software_license>
-                              <breadcrumb>””</breadcrumb>
-                              <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
-                              <hint>””</hint>
-                              <solution>”"</solution>
-               </conflict>
-               <requires>
-                              <module_path>””</module_path>
-                              <name>””</name>
-                              <author>””</author>
-                              <module_license>””</module_license>
-                              <description>””</description>
-                              <type>””</type>
-                              <privilege>user // root</privilege>
-                              <access>remote // local</access>
-                              <platform>linux // unix // windows</platform> <-- need to add windows to schema
-                              <difficulty>low // medium // high</difficulty>
-                              <cve>CVE-[0-9]{4}-[0-9]{1,39}</cve>
-                              <cvss_base_score>*.* where * is 0-9</cvss_base_score>
-                              <cvss_vector>AV:(L|A|N)/AC:(H|M|L)/Au:(M|S|N)/C:(N|P|C)/I:(N|P|C)/A:(N|P|C)</cvss_vector>
-                              <reference>””</reference>
-                              <software_name>””</software_name>
-                              <software_license>””</software_license>
-                              <breadcrumb>””</breadcrumb>
-                              <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
-                              <hint>””</hint>
-                              <solution>”"</solution>
-               </requires>
-               </vulnerability>
+         <!--optional hints-->
+         <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
+         <hint>””</hint>
+         <solution>””</solution>
+         <conflict>
+         <module_path>””</module_path>
+         <name>””</name>
+         <author>””</author>
+         <module_license>””</module_license>
+         <description>””</description>
+         <type>””</type>
+         <privilege>user // root</privilege>
+         <access>remote // local</access>
+         <platform>linux // unix // windows</platform> <-- need to add windows to schema
+         <difficulty>low // medium // high</difficulty>
+         <cve>CVE-[0-9]{4}-[0-9]{1,39}</cve>
+         <cvss_base_score>*.* where * is 0-9</cvss_base_score>
+         <cvss_vector>AV:(L|A|N)/AC:(H|M|L)/Au:(M|S|N)/C:(N|P|C)/I:(N|P|C)/A:(N|P|C)</cvss_vector>
+         <reference>””</reference>
+                        <software_name>””</software_name>
+                        <software_license>””</software_license>
+                        <breadcrumb>””</breadcrumb>
+                        <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
+                        <hint>””</hint>
+                        <solution>”"</solution>
+         </conflict>
+         <requires>
+                        <module_path>””</module_path>
+                        <name>””</name>
+                        <author>””</author>
+                        <module_license>””</module_license>
+                        <description>””</description>
+                        <type>””</type>
+                        <privilege>user // root</privilege>
+                        <access>remote // local</access>
+                        <platform>linux // unix // windows</platform> <-- need to add windows to schema
+                        <difficulty>low // medium // high</difficulty>
+                        <cve>CVE-[0-9]{4}-[0-9]{1,39}</cve>
+                        <cvss_base_score>*.* where * is 0-9</cvss_base_score>
+                        <cvss_vector>AV:(L|A|N)/AC:(H|M|L)/Au:(M|S|N)/C:(N|P|C)/I:(N|P|C)/A:(N|P|C)</cvss_vector>
+                        <reference>””</reference>
+                        <software_name>””</software_name>
+                        <software_license>””</software_license>
+                        <breadcrumb>””</breadcrumb>
+                        <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
+                        <hint>””</hint>
+                        <solution>”"</solution>
+         </requires>
+         </vulnerability>
 ```
