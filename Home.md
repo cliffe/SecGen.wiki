@@ -3,10 +3,15 @@ Welcome to the SecGen wiki!
 ##SecGen Overview
 [SecGen Overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
-##Schemas
+## Modules
+###Schemas
 [XML Schema <-- This may need to be removed as using old input style](https://github.com/cliffe/SecGen/wiki/XML-Schema)
 
 [SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
+
+## Input
+### Scenarios
+[SecGen Scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios)
 
 ##SecGen development guides
 
