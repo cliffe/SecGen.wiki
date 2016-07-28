@@ -1,4 +1,3 @@
-# Getting started with SecGen
 ## First time set-up
 ### Download SecGen
 SecGen can be downloaded from the github repository at [https://github.com/cliffe/SecGen](https://github.com/cliffe/SecGen)
