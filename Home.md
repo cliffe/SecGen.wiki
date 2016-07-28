@@ -7,7 +7,7 @@ Welcome to the SecGen wiki!
 ### Scenarios
 [Getting started with SecGen]()
 
-[Command line arguments]()
+[Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments)
 
 [SecGen Scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios)
 
