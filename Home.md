@@ -4,7 +4,7 @@ Welcome to the SecGen wiki!
 [SecGen Overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
 ## Usage
-### Getting started
+### Getting started with SecGen
 [Getting started with SecGen](https://github.com/cliffe/SecGen/wiki/Getting-started-with-SecGen)
 
 [Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments)
@@ -13,6 +13,8 @@ Welcome to the SecGen wiki!
 [SecGen Scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios)
 
 ## Module Development
+### Getting started with module development
+[Module development overview]()
 ### Schemas
 [XML Schema <-- This may need to be removed as using old input style](https://github.com/cliffe/SecGen/wiki/XML-Schema)
 
