@@ -43,8 +43,12 @@ Welcome to the SecGen wiki!
 [Vulnerabilities - An Overview (What are they and how are they used in SecGen)]()  
 [Vulnerabilities - Create your first vulnerability for SecGen]()
 
-### Facter and puppet
-[Puppet and how to use it to your advantage]()  
+### Puppet
+[Puppet - An Overview of the language and its structure]()
+[Puppet - How it is used in SecGen]()
+[Puppet - How to use it to your advantage]()  
+
+### Facter
 [Facter and how SecGen Uses it]()
 
 ## SecGen development guides
