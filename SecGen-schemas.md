@@ -24,14 +24,14 @@ Minimal bases secgen_metadata.xml file
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.github/cliffe/SecGen/base">
       
-      <name>“String”</name>
-      <author>“String”</author>
+      <name>“”</name>
+      <author>“”</author>
       <module_licence>MIT // Apache v2 // GPLv3</module_licence>
-      <description>“String”</description>
+      <description>“”</description>
       <type>server // desktop // cli</type>
-      <platform>“String”</platform>
-      <distro>“String”</distro>
-      <url>“String”</url>
+      <platform>“”</platform>
+      <distro>“”</distro>
+      <url>“”</url>
 </base>
 ```
 All values for bases secgen_metadata.xml file
@@ -42,46 +42,46 @@ All values for bases secgen_metadata.xml file
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.github/cliffe/SecGen/base">
 
-      <name>“String”</name>
-      <author>“String”</author>
+      <name>“”</name>
+      <author>“”</author>
       <module_licence>MIT // Apache v2 // GPLv3</module_licence>
-      <description>“String”</description>
+      <description>“”</description>
       <type>server // desktop // cli</type>
-      <platform>“String”</platform>
-      <distro>“String”</distro>
-      <url>“String”</url>
-      <reference>“String”</reference>
-      <software_name>“String”</software_name>
-      <software_licence>“String”</software_licence>
+      <platform>“”</platform>
+      <distro>“”</distro>
+      <url>“”</url>
+      <reference>“”</reference>
+      <software_name>“”</software_name>
+      <software_licence>“”</software_licence>
 
       <conflict>
-            <module_path>"String"</module_path>
-            <name>"String"</name>
-            <author>"String"</author>
-            <module_licence>"String"</module_licence>
-            <description>"String"</description>
-            <type>"String"</type>
-            <platform>"String"</platform>
-            <distro>"String"</distro>
-            <url>"String"</url>
-            <vagrantbase>"String"</vagrantbase>
-            <reference>"String"</reference>
-            <software_licence>"String"</software_licence>
+            <module_path>“”</module_path>
+            <name>“”</name>
+            <author>“”</author>
+            <module_licence>“”</module_licence>
+            <description>“”</description>
+            <type>“”</type>
+            <platform>“”</platform>
+            <distro>“”</distro>
+            <url>“”</url>
+            <vagrantbase>“”</vagrantbase>
+            <reference>“”</reference>
+            <software_licence>“”</software_licence>
       </conflict>
 
       <requires>
-            <module_path>"String"</module_path>
-            <name>"String"</name>
-            <author>"String"</author>
-            <module_licence>"String"</module_licence>
-            <description>"String"</description>
-            <type>"String"</type>
-            <platform>"String"</platform>
-            <distro>"String"</distro>
-            <url>"String"</url>
-            <vagrantbase>"String"</vagrantbase>
-            <reference>"String"</reference>
-            <software_licence>"String"</software_licence>
+            <module_path>“”</module_path>
+            <name>“”</name>
+            <author>“”</author>
+            <module_licence>“”</module_licence>
+            <description>“”</description>
+            <type>“”</type>
+            <platform>“”</platform>
+            <distro>“”</distro>
+            <url>“”</url>
+            <vagrantbase>“”</vagrantbase>
+            <reference>“”</reference>
+            <software_licence>“”</software_licence>
       </requires>
 </base>
 ```
@@ -93,10 +93,10 @@ Minimal network secgen_metadata.xml file
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://www.github/cliffe/SecGen/network">
 	
-         <name></name>
-         <author></author>
+         <name>“”</name>
+         <author>“”</author>
          <module_license>MIT // Apache v2 // GPLv3</module_license>
-         <description></description>
+         <description>“”</description>
          <type>public_network // private_network</type>
          <range>***.***.***.*** where * is 0-9</range>
 </network>
@@ -109,19 +109,19 @@ All values network secgen_metadata.xml file
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://www.github/cliffe/SecGen/network">
 
-	<name></name>
-	<author></author>
+	<name>“”</name>
+	<author>“”</author>
 	<module_license>MIT // Apache v2 // GPLv3</module_license>
-	<description></description>
+	<description>“”</description>
 	<type>public_network // private_network</type>
 	<range>***.***.***.*** where * is 0-9</range>
 	<conflict>
-	        <name></name>
-	        <author></author>
-        	<module_license></module_licence>
-        	<description></description>
-	        <type></type>
-        	<range></range>
+	        <name>“”</name>
+	        <author>“”</author>
+        	<module_license>“”</module_licence>
+        	<description>“”</description>
+	        <type>“”</type>
+        	<range>“”</range>
         </conflict>
 </network>
 ```
@@ -285,7 +285,7 @@ All values vulnerability secgen_metadata.xml file
                         <breadcrumb>””</breadcrumb>
                         <msf_module>exploit/[a-zA-Z0-9_\-/]+</msf_module>
                         <hint>””</hint>
-                        <solution>”"</solution>
+                        <solution>“”</solution>
          </requires>
          </vulnerability>
 ```
