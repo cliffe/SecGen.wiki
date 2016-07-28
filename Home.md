@@ -16,7 +16,7 @@ Welcome to the SecGen wiki!
 [SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 
-##SecGen development guides
+###SecGen development guides
 
 [Create a SecGen Service Module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-service-module-from-an-existing-Puppet-module)
 
