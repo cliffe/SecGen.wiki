@@ -3,18 +3,25 @@ Welcome to the SecGen wiki!
 ##SecGen Overview
 [SecGen Overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
-## Use
+## Usage
 ### Scenarios
 [Getting started with SecGen]()
+
 [Command line arguments]()
+
 [SecGen Scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios)
 
 ## Development
-###Schemas
+### Schemas
 [XML Schema <-- This may need to be removed as using old input style](https://github.com/cliffe/SecGen/wiki/XML-Schema)
 
 [SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
+### Baseboxes
+
+### Facter and puppet
+
+### Vagrant
 
 ###SecGen development guides
 
