@@ -1,7 +1,7 @@
 Welcome to the SecGen wiki!
 
 ##SecGen Overview
-[SecGen Overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview
+[SecGen Overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
 ##Schemas
 [XML Schema](https://github.com/cliffe/SecGen/wiki/XML-Schema)
