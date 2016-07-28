@@ -13,7 +13,7 @@ Welcome to the SecGen wiki!
 
 ## Module Development guides
 ### Getting started with module development
-[Module development overview]()
+[Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview)
 
 ### Import your first module
 [Create a SecGen Service Module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-service-module-from-an-existing-Puppet-module)
