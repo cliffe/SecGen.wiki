@@ -1,10 +1,10 @@
 **# SecGen schemas**
 ## SecGen currently has 5 schemas:
-* I - base_metadata_schema.xsd
-* II - network_metadata_schema.xsd
-* III - scenario_schema.xsd
-* IV - service_metadata_schema.xsd
-* V – vulnerability_metadata_schema.xsd
+1. base_metadata_schema.xsd
+1. network_metadata_schema.xsd
+1. scenario_schema.xsd
+1. service_metadata_schema.xsd
+1. vulnerability_metadata_schema.xsd
 
 ## Where are the schemas found?
 All schemas can be found under the directory SecGen/lib/schemas/.
