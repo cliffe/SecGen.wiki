@@ -1,4 +1,3 @@
-# Module development overview
 ## What are modules?
 Modules are directories filled with different types of files with the same overriding structure that is a modified version of the puppet structure, (more on the puppet structure and puppet in general can be found [here](https://github.com/cliffe/SecGen/wiki/Puppet---An-Overview-of-the-language-and-its-structure)).  
 
