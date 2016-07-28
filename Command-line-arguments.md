@@ -26,5 +26,5 @@ command
 OPTIONS:  
  --output-dir [output dir]: directory to place all puppet and vagrant output files into
  --validate-scenario [xml file]: validates the given xml file against the scenario schema, any errors are displayed so they can be corrected
- --validate-module [module path]: spins up the given module on a test virtual machine to make sure it functions properly
+ --validate-module [module path]: spins up the given module on a test virtual machine to make sure it functions as desired
 ```
