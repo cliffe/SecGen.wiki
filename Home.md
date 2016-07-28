@@ -45,8 +45,8 @@ Welcome to the SecGen wiki!
 
 ### Puppet
 [Puppet - An Overview of the language and its structure](https://github.com/cliffe/SecGen/wiki/Puppet---An-Overview-of-the-language-and-its-structure)  
-[Puppet - How it is used in SecGen]()
-[Puppet - How to use it to your advantage]()  
+[Puppet - How it is used in SecGen]()  
+[Puppet - How to use it to your advantage (The advanced stuff)](https://github.com/cliffe/SecGen/wiki/Puppet---How-to-use-it-to-your-advantage-(The-advanced-stuff))  
 
 ### Facter
 [Facter and how SecGen Uses it]()
