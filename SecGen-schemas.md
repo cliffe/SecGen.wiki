@@ -61,7 +61,7 @@ All values for bases secgen_metadata.xml file
             <module_licence>“”</module_licence>
             <description>“”</description>
             <type>“”</type>
-            <platform>“”</platform>
+            <platform>linux // unix // windows</platform>
             <distro>“”</distro>
             <url>“”</url>
             <vagrantbase>“”</vagrantbase>
@@ -76,7 +76,7 @@ All values for bases secgen_metadata.xml file
             <module_licence>“”</module_licence>
             <description>“”</description>
             <type>“”</type>
-            <platform>“”</platform>
+            <platform>linux // unix // windows</platform>
             <distro>“”</distro>
             <url>“”</url>
             <vagrantbase>“”</vagrantbase>
