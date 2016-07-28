@@ -5,7 +5,7 @@ Welcome to the SecGen wiki!
 
 ##Schemas
 [XML Schema <-- This may need to be removed as using old input style](https://github.com/cliffe/SecGen/wiki/XML-Schema)
-##Schemas
+
 [SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 ##SecGen development guides
