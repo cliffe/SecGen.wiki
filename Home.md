@@ -36,7 +36,7 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [Networks - How to create custom Networks for SecGen](https://github.com/cliffe/SecGen/wiki/Networks---How-to-create-custom-Networks-for-SecGen)
 
 ### Services
-[Services - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Services---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen)  
+[Services - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Services---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
 [Services - Importing your first service from puppetforge](https://github.com/cliffe/SecGen/wiki/Services---Create-your-first-custom-service-for-SecGen)  
 [Services - How to create custom services for SecGen](https://github.com/cliffe/SecGen/wiki/Services---Importing-your-first-service-from-puppetforge)
 
