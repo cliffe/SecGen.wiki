@@ -1,6 +1,6 @@
 ## First time set-up
 ### Download SecGen
-SecGen can be downloaded from the github repository at [https://github.com/cliffe/SecGen](https://github.com/cliffe/SecGen)
+SecGen can be downloaded from the github repository at <https://github.com/cliffe/SecGen>
 
 ### Navigate to the directory containing SecGen
 Use either the command prompt or linux terminal to navigate to the directory containing SecGen.
