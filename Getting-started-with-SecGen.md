@@ -9,17 +9,17 @@ Enter the SecGen directory
 ### Ensure ruby is installed
 Ensure ruby is installed by using the command ruby --version, check your version of ruby is compatible with SecGen.
 (Currently ruby > ... is supported). <--- TODO 
-If ruby is not installed, instructions on how to install it can be found at [https://www.ruby-lang.org/en/downloads/](https://www.ruby-lang.org/en/downloads/).
+If ruby is not installed, instructions on how to install it can be found at <https://www.ruby-lang.org/en/downloads/>.
 
 ### Ensure virtualbox is installed
 Ensure virtualbox is installed and verify the version number is compatible with SecGen.
 (Currently virtualbox > ... is supported). <--- TODO
-If virtualbox is not installed, instructions on how to install it can be found at [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads).
+If virtualbox is not installed, instructions on how to install it can be found at <https://www.virtualbox.org/wiki/Downloads>.
 
 ### Ensure vagrant is installed
 Ensure vagrant is installed by using the command vagrant --version, check your version of vagrant is compatible with SecGen.
 (Currently vagrant > ... is supported). <--- TODO
-If vagrant is not installed, instructions on how to install it can be found at [https://www.vagrantup.com/downloads.html](https://www.vagrantup.com/downloads.html).
+If vagrant is not installed, instructions on how to install it can be found at <https://www.vagrantup.com/downloads.html>.
 
 ### Ensure bundler is installed
 Execute the command 'gem install bundle' to install bundler.
