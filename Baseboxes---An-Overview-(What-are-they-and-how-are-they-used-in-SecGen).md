@@ -19,7 +19,7 @@ Atlas contains a large selection of baseboxes, however most are biased towards l
 The most probable scenario for gaining more windows baseboxes is by creating them yourself, this can also help with licensing, as you can use your own windows licenses or free trials.  
 _Please note: Like all code in SecGen, we do not want non foss (free open source software) licences in SecGen's core code repositories, this is because SecGen will not be able to group the entire code base under a foss license. This doesn't however mean that you can't use other licenses in your local copies, just that we don't want these licenses to touch the main SecGen repositories._
 
-## What do baseboxes actually contain
+## What do base modules actually contain
 Base modules contain all information necessary to spawn the selected basebox into a virtual machine in vagrant.
 
 ## Where can I get more information on creating base modules
