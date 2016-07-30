@@ -23,7 +23,6 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [Module licensing - How to avoid precarious situations](https://github.com/cliffe/SecGen/wiki/Module-licensing---How-to-avoid-precarious-situations)
 
 ### Schemas
-[XML Schema <-- This may need to be removed as using old input style](https://github.com/cliffe/SecGen/wiki/XML-Schema)  
 [SecGen Schemas - What are they and how to they relate to secgen_metadata.xml and scenario files](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 ### Baseboxes
