@@ -6,7 +6,7 @@ SecGen, or Security Scenario Generator, is a platform for creating vulnerable vi
 
 ## What problem does SecGen solve
 
-Computer Security beginners often cut their teeth on pre-built virtual machine boxes, such as (Metasploitable2)<https://sourceforge.net/projects/metasploitable/files/Metasploitable2/> or those found at [vulnhub]<https://www.vulnhub.com/>. Boxes like this are great for self directed learning and are generally well documented with plenty of solutions and walk-through guides available online. 
+Computer Security beginners often cut their teeth on pre-built virtual machine boxes, such as [Metasploitable2](https://sourceforge.net/projects/metasploitable/files/Metasploitable2/) or those found at [vulnhub](https://www.vulnhub.com/). Boxes like this are great for self directed learning and are generally well documented with plenty of solutions and walk-through guides available online. 
 
 Although pre-built boxes benefit students' extra-curricular learning, the fact they are well documented poses a problem for use in formal education. Professors and lecturers time is generally stretched thin and vetting potential candidate boxes for use in an assignment is time which could be better spent elsewhere.
 
