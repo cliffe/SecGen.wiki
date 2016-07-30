@@ -13,16 +13,16 @@ Base modules are stored in the bases directory, a simplified SecGen file structu
     /bases
 ```
 
-## Where can I get new base modules from
+## Where can I get new base modules from?
 Baseboxes are usually downloaded from a remote repository, an example repository that some of the SecGen baseboxes use is <https://atlas.hashicorp.com/boxes/search>.  
 Atlas contains a large selection of baseboxes, however most are biased towards linux.
 The most probable scenario for gaining more windows baseboxes is by creating them yourself, this can also help with licensing, as you can use your own windows licenses or free trials.  
 _Please note: Like all code in SecGen, we do not want non foss (free open source software) licences in SecGen's core code repositories, this is because SecGen will not be able to group the entire code base under a foss license. This doesn't however mean that you can't use other licenses in your local copies, just that we don't want these licenses to touch the main SecGen repositories._
 
-## What do base modules actually contain
+## What do base modules actually contain?
 Base modules contain all information necessary to spawn the selected basebox into a virtual machine in vagrant.
 
-## Where can I get more information on creating base modules
+## Where can I get more information on creating base modules?
 More detailed information about the general structure of modules can be found in: [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
 A detailed analysis of all the different tags and types allowed in the secgen_metadata.xml and scenario files is in: [SecGen schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas).  
 A guide to importing your first baseboxes can be found at: [Importing your first basebox](https://github.com/cliffe/SecGen/wiki/Baseboxes---Importing-your-first-basebox).  
