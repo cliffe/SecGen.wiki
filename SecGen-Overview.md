@@ -18,7 +18,7 @@ The metadata held about each module contains information such as the type of sof
 
 For example the [default_scenario.xml](https://github.com/cliffe/SecGen/blob/master/scenarios/default_scenario.xml) specifies that the user wants a linux basebox with 2 vulnerabilities, 1 service and 1 network. The first vulnerability needs to be a user privilege, remotely accessible vulnerability and the second needs a root-level local vulnerability and the service module has no constraints. 
 
-SecGen will filter through it's modules using the secgen_metadata.xml contents and select appropriate services and vulnerabilities. If more than 1 module fits the criteria specified in the scenario the module selected will be random. As the service module in the default_scenario example has no constraints SecGen will select any random service module for installation/configuration, as long as there are no conflicts with selected modules.
+SecGen will filter through it's modules using the secgen_metadata.xml contents and select appropriate services and vulnerabilities. If more than 1 module fits the criteria specified in the scenario the module selected will be random. As the service module in the default_scenario example has no constraints SecGen will select any random service module for installation/configuration, as long as there are no conflicts between the selected modules.
 
 
 ## Planned future development
