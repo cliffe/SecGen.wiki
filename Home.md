@@ -5,15 +5,15 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [SecGen Overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
 ## Usage
-### Getting started with SecGen
-[Getting started with SecGen](https://github.com/cliffe/SecGen/wiki/Getting-started-with-SecGen)  
+### Getting started
+[Getting started](https://github.com/cliffe/SecGen/wiki/Getting-started-with-SecGen)  
 [Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments)
 
 ### Scenarios
 [SecGen Scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios)
 
-## Module Development guides
-### Getting started with module development
+## Development guides
+### Module development 
 [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview)
 
 ### Import your first module
