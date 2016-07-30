@@ -23,7 +23,6 @@ SecGen will filter through it's modules using the secgen_metadata.xml contents a
 
 ## Planned future development
 
-SecGen future development areas:
   * CTF capabilities
   * Improved reporting functionality
   * Web frontend 
