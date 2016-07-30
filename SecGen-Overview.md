@@ -1,4 +1,4 @@
-# SecGen Overview
+# SecGen overview
 
 ## What is SecGen?
 
