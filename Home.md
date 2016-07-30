@@ -55,12 +55,9 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 ### Vagrant
 [Vagrant - How is it integrated into SecGen's core code](https://github.com/cliffe/SecGen/wiki/Vagrant---How-is-it-integrated-into-SecGen's-core-code)  
 
+### More reading
+[Other links for extra reading]()  
+[SecGen glossary]()
+
 ## SecGen development guides
 [Git workflow guide](https://docs.google.com/document/d/1wy96CR-OniA3jfsq2MshnfoaWvXTkczfsSuYGQ_HLPY/edit?usp=sharing)
-
-## Need more help?
-## Other links
-[Other links for extra reading]()
-
-## Term glossary
-[SecGen glossary]()
