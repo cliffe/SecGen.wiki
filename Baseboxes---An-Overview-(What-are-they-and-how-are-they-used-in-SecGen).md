@@ -33,7 +33,7 @@ The module structure for base modules is:
 For in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases).
 
 ## Where can I get more information on creating base modules?
-More detailed information about the general structure of modules can be found in: [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
-A detailed analysis of all the different tags and types allowed in the secgen_metadata.xml and scenario files is in: [SecGen schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas).  
+More detailed information about the general structure of modules can be found in: [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).  
+A detailed analysis of all the different tags and types allowed in the secgen_metadata.xml and scenario files is in: [SecGen schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases).  
 A guide to importing your first baseboxes can be found at: [Importing your first basebox](https://github.com/cliffe/SecGen/wiki/Baseboxes---Importing-your-first-basebox).  
 A guide to creating your own baseboxes can be found at: [How to create custom baseboxes for SecGen](https://github.com/cliffe/SecGen/wiki/Baseboxes---How-to-create-custom-baseboxes-for-SecGen)
