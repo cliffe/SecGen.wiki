@@ -1,6 +1,7 @@
 ## What are services?
 Services, in relation to SecGen, are secure programs that are linked to a network service socket.  
-However, services can include secure programs that will add more depth to the generated image. <-- Take out if adding a utilities folder.
+However, services can include secure programs that will add more depth to the generated image.  
+_^^^^^ Take out if adding a utilities folder ^^^^^_.
 
 ## What are service modules?
 Service modules are SecGen modules that install and configure secure services on the generated virtual machine.  
@@ -22,9 +23,24 @@ Service modules are stored in the services directory, a simplified SecGen file s
 New service modules can be created via importing puppet modules from places like [puppetforge](https://forge.puppet.com/) and modifying them into [SecGen's module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).
 
 ## What do service modules actually contain?
-A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview). The structure of the service modules secgen_metadata.xml can be found [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#services). 
+The services folder is structured as shown below:
+```
+/services
+  /unix
+    /{service_type}
+      /{service_name_#1}
+      /{service_name_#2}
+  /windows
+    /{service_type}
+      /{service_name_#1}
+      /{service_name_#2}
+```
+
+A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
+The structure of the service modules secgen_metadata.xml can be found [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#services). 
 
 **_TODO FINISH OFF_**
 
 ## Where can I get more information on creating service modules?
+A detailed guide to creating your own service modules can be found at [Services - Create your first custom service for SecGen](https://github.com/cliffe/SecGen/wiki/Services---Create-your-first-custom-service-for-SecGen)  
 **_TODO FINISH OFF_**
