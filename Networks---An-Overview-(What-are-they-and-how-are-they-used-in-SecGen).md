@@ -1,10 +1,10 @@
-## What are network modules
+## What are network modules?
 Network modules are modules that control the interaction between different virtual machines and their network interfaces.
 
-## How are network modules used in SecGen
+## How are network modules used in SecGen?
 Network modules are used to specify thing like network range
 
-## Why are network modules useful
+## Why are network modules useful?
 Network modules control most networking, so if you want to have a dhcp interface, use the network module for it; want to connect two machines together, use the same network range module for it.  
 This should show the usefulness and versatility of network modules.
 
@@ -20,3 +20,41 @@ A more complex example where network modules can be used would be where direct a
 ```
 
 **_TODO: NEEDS TO BE FINISHED_**
+
+## Where can I get new network modules from?
+There currently are not any network module repositories, therefore the only way to get new network modules is by creating them.  
+However, there should be a growing number of network modules being developed, these will be added to SecGen's main code base, and can be used in custom scenarios.
+
+## What do network modules actually contain?  
+Network modules contain all information necessary to spawn the selected network structure into a virtual machine using vagrant.
+A variation on the default module structure is used for base modules.
+The module structure for network modules is: 
+```
+\networks
+  \{network_type:#1}
+    \{network_name:#1}
+      \secgen_metadata.xml
+    \{network_name:#2}
+      \secgen_metadata.xml
+
+  \{network_type:#2}
+```
+
+An example using host_only networks is shown below:
+```
+\networks
+  \host_only
+    \private_network_1
+      \secgen_metadata.xml
+    \private_network_2
+      \secgen_metadata.xml
+    \private_network_3
+      \secgen_metadata.xml
+```
+
+For in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#networks).
+
+## Where can I get more information on creating network modules?
+More detailed information about the general structure of modules can be found in: [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).  
+A detailed analysis of all the different tags and types allowed in the secgen_metadata.xml and scenario files is in: [SecGen schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#networks).  
+A guide to creating your own networks can be found at: [How to create custom networks for SecGen](https://github.com/cliffe/SecGen/wiki/Networks---How-to-create-custom-Networks-for-SecGen)
