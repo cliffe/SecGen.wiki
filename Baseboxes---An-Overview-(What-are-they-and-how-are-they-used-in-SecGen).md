@@ -20,7 +20,17 @@ The most probable scenario for gaining more windows baseboxes is by creating the
 _Please note: Like all code in SecGen, we do not want non foss (free open source software) licences in SecGen's core code repositories, this is because SecGen will not be able to group the entire code base under a foss license. This doesn't however mean that you can't use other licenses in your local copies, just that we don't want these licenses to touch the main SecGen repositories._
 
 ## What do base modules actually contain?
-Base modules contain all information necessary to spawn the selected basebox into a virtual machine in vagrant.
+Base modules contain all information necessary to spawn the selected basebox into a virtual machine in vagrant.  
+A variation on the [default module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take) is used for base modules.  
+The module structure for base modules is:  
+```
+\bases
+  \{module_#1_name}
+    \secgen_metadata.xml
+  \{module_#2_name}
+    \secgen_metadata.xml
+```
+For in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases).
 
 ## Where can I get more information on creating base modules?
 More detailed information about the general structure of modules can be found in: [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
