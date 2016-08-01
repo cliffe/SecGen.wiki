@@ -34,9 +34,9 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [Create a SecGen Service Module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-service-module-from-an-existing-Puppet-module)
 
 ### Custom modules
-[Baseboxes - How to create custom baseboxes for SecGen](https://github.com/cliffe/SecGen/wiki/Baseboxes---How-to-create-custom-baseboxes-for-SecGen)
-[Networks - How to create custom Networks for SecGen](https://github.com/cliffe/SecGen/wiki/Networks---How-to-create-custom-Networks-for-SecGen)
-[Services - How to create custom services for SecGen](https://github.com/cliffe/SecGen/wiki/Services---Importing-your-first-service-from-puppetforge)
+[Baseboxes - How to create custom baseboxes for SecGen](https://github.com/cliffe/SecGen/wiki/Baseboxes---How-to-create-custom-baseboxes-for-SecGen)  
+[Networks - How to create custom Networks for SecGen](https://github.com/cliffe/SecGen/wiki/Networks---How-to-create-custom-Networks-for-SecGen)  
+[Services - How to create custom services for SecGen](https://github.com/cliffe/SecGen/wiki/Services---Importing-your-first-service-from-puppetforge)  
 [Vulnerabilities - Create your first vulnerability for SecGen](https://github.com/cliffe/SecGen/wiki/Vulnerabilities---Create-your-first-vulnerability-for-SecGen)
 
 ### Puppet
