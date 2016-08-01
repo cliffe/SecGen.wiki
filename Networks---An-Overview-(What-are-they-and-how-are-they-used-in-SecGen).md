@@ -19,8 +19,6 @@ A more complex example where network modules can be used would be where direct a
 /back-end servers          192.168.5.50     <- we want to get here
 ```
 
-**_TODO: NEEDS TO BE FINISHED_**
-
 ## Where can I get new network modules from?
 There currently are not any network module repositories, therefore the only way to get new network modules is by creating them.  
 However, there should be a growing number of network modules being developed, these will be added to SecGen's main code base, and can be used in custom scenarios.
