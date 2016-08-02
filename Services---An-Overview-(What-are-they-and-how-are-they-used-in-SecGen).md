@@ -1,7 +1,5 @@
 ## What are services?
 Services, in relation to SecGen, are secure programs that are linked to a network service socket.  
-However, services can include secure programs that will add more depth to the generated image.  
-_^^^^^ Take out if adding a utilities folder ^^^^^_.
 
 ## What are service modules?
 Service modules are SecGen modules that install and configure secure services on the generated virtual machine.  
