@@ -1,4 +1,3 @@
-# SecGen schemas
 ## SecGen currently has 6 schemas:
 1. base_metadata_schema.xsd
 1. network_metadata_schema.xsd
