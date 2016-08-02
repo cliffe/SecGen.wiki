@@ -1,19 +1,18 @@
 # SecGen schemas
-## SecGen currently has 5 schemas:
+## SecGen currently has 6 schemas:
 1. base_metadata_schema.xsd
 1. network_metadata_schema.xsd
 1. scenario_schema.xsd
 1. service_metadata_schema.xsd
+1. utility_metadata_schema.xsd
 1. vulnerability_metadata_schema.xsd
 
 ## Where are the schemas found?
 All schemas can be found under the directory SecGen/lib/schemas/.
 
 ## What do the schemas actually do?
-Each schema ensures all secgen_metadata.xml files and scenario files have a valid structure with valid values.
-
-### The base schema
-Each schema validates the structure of the corresponding xml tag, e.g. the base_metadata_schema.xsd schema ensures the &lt;base&gt; contains the correct base structure.
+Schemas ensures all secgen_metadata.xml files and scenario files have a valid structure with valid values.
+Each schema validates the structure of the corresponding XML tag, e.g. the base_metadata_schema.xsd schema ensures the &lt;base&gt; contains the correct base structure.
 
 ## Bases
 Minimal bases secgen_metadata.xml file
@@ -191,6 +190,73 @@ All values services secgen_metadata.xml file
                   <software_license>””</software_license>
          </requires>
 </services>
+```
+## Utilities
+Minimal utility secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+<utility xmlns="http://www.github/cliffe/SecGen/utility"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/utility">
+
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <platform>linux // unix // windows</platform>
+</utility>
+```
+
+Utility secgen_metadata.xml file with all available values
+```xml
+<?xml version="1.0"?>
+<utility xmlns="http://www.github/cliffe/SecGen/utility"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/utility">
+
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <platform>linux // unix // windows</platform>
+  
+         <!--optional details-->
+         <reference>””</reference>
+         <software_name>””</software_name>
+         <software_license>””</software_license>
+         
+         <!--Conflicts ensure no duplicate software installations-->
+         <conflict>
+                  <software_name>””</software_name>
+                  <conflict>
+                  <module_path>””</module_path>
+                  <name>””</name>
+                  <author>””</author>
+                  <module_license>””</module_license>
+                  <description>””</description>
+                  <type>””</type>
+                  <platform>linux // unix // windows</platform>
+                  <reference>””</reference>
+                  <software_name>””</software_name>
+                  <software_license>””</software_licence>
+         </conflict>
+
+         <!--Requires ensures all prerequisite modules installed-->
+         <requires>
+                  <module_path>””</module_path>
+                  <name>””</name>
+                  <author>””</author>
+                  <module_license>””</module_licence>
+                  <description>””</description>
+                  <type>””</type>
+                  <platform>linux // unix // windows</platform>
+                  <reference>””</reference>
+                  <software_name>””</software_name>
+                  <software_license>””</software_license>
+         </requires>
+</utility>
 ```
 ## Vulnerabilities
 Minimal vulnerability secgen_metadata.xml file
