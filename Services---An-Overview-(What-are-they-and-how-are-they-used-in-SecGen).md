@@ -7,7 +7,7 @@ Services are usually installed to a network service socket.
 Installing services on network service sockets allows scanning tools to detect both secure and non-secure services, ensuring differentiation will need to occur to allow exploitation of the machine.
 
 ## Where do secure non network socket services go?
-Non networked services currently reside in the services directory, _we know we just told you not to do this_, however there will most likely be another type of module introduced into SecGen soon, whether this is for all non network socket programs or whether it will be more separated still has to be decided.
+Non networked services can be found in the utility modules directory.
 
 ## Where are service modules stored?
 Service modules are stored in the services directory, a simplified SecGen file structure to the services directory is below:
