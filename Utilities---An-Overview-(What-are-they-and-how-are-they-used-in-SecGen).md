@@ -41,7 +41,7 @@ A template structure of the utility modules secgen_metadata.xml can be found [he
 
 **_TODO FINISH OFF?_**
 
-## Where can I get more information on creating service modules?
-A detailed guide to creating your own service modules can be found at [Services - Create your first custom service for SecGen](https://github.com/cliffe/SecGen/wiki/Services---Create-your-first-custom-service-for-SecGen)  
+## Where can I get more information on creating utility modules?
+A detailed guide to creating your own utiliy modules can be found at [Utility - Create your first custom utility for SecGen](https://github.com/cliffe/SecGen/wiki/Utilities---Create-your-first-custom-utility-for-SecGen)  
 
 **_TODO FINISH OFF?_**
