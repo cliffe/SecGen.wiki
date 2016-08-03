@@ -41,6 +41,6 @@ A Scenario can have multiple Systems, each of which can have multiple Modules, w
 SecGen allows for specifying which modules you require with varying degrees of granularity. In the default scenario the two vulnerabilities use the XML attributes to specify the type of vulnerability they would like. SecGen will try and find a module which fits the specified criteria. If multiple modules meet the requirements a valid module will be chosen at random.
 
 ## Choosing a specific module
-Use a specific module by using the type and the module path:
+Use a specific module by using the type and the module path:  
 `<service module_path="modules/services/unix/http/apache"/>`
 
