@@ -28,6 +28,6 @@ Welcome to the SecGen wiki!
 ## SecGen core code development guides
 
 
-## More reading
+## Additional reading
 [Git workflow guide](https://docs.google.com/document/d/1wy96CR-OniA3jfsq2MshnfoaWvXTkczfsSuYGQ_HLPY/edit?usp=sharing)  
 [SecGen glossary](https://github.com/cliffe/SecGen/wiki/SecGen-glossary)
