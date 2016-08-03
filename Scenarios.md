@@ -1,8 +1,9 @@
 Table of Contents
 [Overview](#overview)
 [The default scenario](#the-default-scenario)
-[](#)
-[](#)
+[Scenario breakdown](#scenario-breakdown)
+[Specifying attributes](#specifying-attributes)  
+[Choosing a specific module](#choosing-a-specific-module)
 
 ## Overview
 Scenarios are an XML representation of a configuration of machine(s) for SecGen to generate. This is where the user specifies which base boxes, networks, services, utilities and vulnerabilities they would like to use. There are many [example scenarios](https://github.com/cliffe/SecGen/tree/master/scenarios/simple_examples) availible for use.
@@ -31,12 +32,15 @@ The [default scenario](https://github.com/cliffe/SecGen/tree/master/scenarios/de
 
 This scenario creates a system called 'storage_server' which uses a linux base with two vulnerabilities, a remote one which gives user privileges and a local vulnerability which gives root privileges, one service and a private network which uses dhcp.
 
-A System can have Modules, which can be of the type [Base](https://github.com/cliffe/SecGen/wiki/Basebox), [Network](https://github.com/cliffe/SecGen/wiki/Network-Modules), [Service](https://github.com/cliffe/SecGen/wiki/Service-Modules), [Utility](https://github.com/cliffe/SecGen/wiki/Utility-Modules) or [Vulnerability](https://github.com/cliffe/SecGen/wiki/Vulnerability-Modules).
+## Scenario breakdown
 
-## 
+A Scenario can have multiple Systems, each of which can have multiple Modules, which can be of the type [Base](https://github.com/cliffe/SecGen/wiki/Basebox), [Network](https://github.com/cliffe/SecGen/wiki/Network-Modules), [Service](https://github.com/cliffe/SecGen/wiki/Service-Modules), [Utility](https://github.com/cliffe/SecGen/wiki/Utility-Modules) or [Vulnerability](https://github.com/cliffe/SecGen/wiki/Vulnerability-Modules).
 
-SecGen allows for specifying which modules you require with varying degrees of granularity. In the above example 
+## Specifying attributes
 
-You can use a specific module by using the name or the module path:
-``
-``
+SecGen allows for specifying which modules you require with varying degrees of granularity. In the default scenario the two vulnerabilities use the XML attributes to specify the type of vulnerability they would like. SecGen will try and find a module which fits the specified criteria. If multiple modules meet the requirements a valid module will be chosen at random.
+
+## Choosing a specific module
+Use a specific module by using the type and the module path:
+`<service module_path="modules/services/unix/http/apache"/>`
+
