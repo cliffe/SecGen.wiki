@@ -1,14 +1,16 @@
-## Overview
-Scenarios can be created to generate any number of virtual machines, from servers to desktops
+Table of Contents
+[Overview](#overview)
+[The default scenario](#the-default-scenario)
+[](#)
+[](#)
 
-## Types of scenarios
-There are two types of scenario:
-* The default scenario
-* Custom scenarios
+## Overview
+Scenarios are an XML representation of a configuration of machine(s) for SecGen to generate. This is where the user specifies which base boxes, networks, services, utilities and vulnerabilities they would like to use. There are many [example scenarios](https://github.com/cliffe/SecGen/tree/master/scenarios/simple_examples) availible for use.
 
 ### The default scenario
-The default scenario is a fall-back scenario that should not be changed. If a command line argument fails or is not completed properly SecGen may fall-back to using the default scenario.
-This scenario will generate a virtual machine with a randomised selection of installed services, vulnerabilities and distros.
+The [default scenario](https://github.com/cliffe/SecGen/tree/master/scenarios/default_scenario.xml) is run when no other scenario is specified. If a command line argument fails or is not completed properly SecGen will fall-back to using the default scenario.
+
+This scenario creates a system called 'storage_server' which uses a linux base with two vulnerabilities, one service and a network.
 
 ### Custom scenarios
 Custom scenarios can be created to give more personalised virtual machines.
@@ -33,3 +35,4 @@ This is the default scenario that can be used as a template for building custom 
 	</system>
 </scenario>
 ```
+
