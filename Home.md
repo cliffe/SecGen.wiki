@@ -34,9 +34,6 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [Services - Importing your first service from puppetforge](https://github.com/cliffe/SecGen/wiki/Services---Importing-your-first-service-from-puppetforge)  
 [Utilities - Importing your first utility from puppetforge](https://github.com/cliffe/SecGen/wiki/Utilities---Importing-your-first-utility-from-puppetforge)  
 
-### Custom modules  
-[Vulnerabilities - Create your first vulnerability for SecGen](https://github.com/cliffe/SecGen/wiki/Vulnerabilities---Create-your-first-vulnerability-for-SecGen)
-
 ### Puppet
 [Puppet - An Overview of the language and its structure](https://github.com/cliffe/SecGen/wiki/Puppet---An-Overview-of-the-language-and-its-structure)  
 [Puppet - How it is used in SecGen](https://github.com/cliffe/SecGen/wiki/Puppet---How-it-is-used-in-SecGen)  
