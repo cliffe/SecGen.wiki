@@ -22,24 +22,11 @@ Welcome to the SecGen wiki!
 [Utility Modules](https://github.com/cliffe/SecGen/wiki/Utility-Modules)  
 [Vulnerability Modules](https://github.com/cliffe/SecGen/wiki/Vulnerability-Modules)
 
-### Importing modules
-[Baseboxes - Importing your first basebox](https://github.com/cliffe/SecGen/wiki/Baseboxes---Importing-your-first-basebox)  
-[Services - Importing your first service from puppetforge](https://github.com/cliffe/SecGen/wiki/Services---Importing-your-first-service-from-puppetforge)  
-[Utilities - Importing your first utility from puppetforge](https://github.com/cliffe/SecGen/wiki/Utilities---Importing-your-first-utility-from-puppetforge)  
-
 ### Module licensing
 [Module licensing - How to avoid precarious situations](https://github.com/cliffe/SecGen/wiki/Module-licensing---How-to-avoid-precarious-situations)
 
+## SecGen core code development guides
 
-## Corecode development guides
-### Ruby
-[Ruby - The language of SecGen]()
-
-### Facter
-[Facter - How is it integrated into SecGen](https://github.com/cliffe/SecGen/wiki/Facter---How-is-it-integrated-into-SecGen)
-
-### Vagrant  
-[Vagrant - How is it integrated into SecGen's core code](https://github.com/cliffe/SecGen/wiki/Vagrant---How-is-it-integrated-into-SecGen's-core-code)  
 
 ## More reading
 [Git workflow guide](https://docs.google.com/document/d/1wy96CR-OniA3jfsq2MshnfoaWvXTkczfsSuYGQ_HLPY/edit?usp=sharing)  
