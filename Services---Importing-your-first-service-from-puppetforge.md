@@ -1,4 +1,4 @@
-SecGen uses Puppet to provision its modules to the generated virtual machine. This guide will detail the development process and provisioning of the [Apache puppet module found on the Puppet Forge](https://forge.puppetlabs.com/example42/apache)
+SecGen uses Puppet to provision its modules to the generated virtual machine. This guide will detail the development process and provisioning of the [Apache puppet module found on the Puppet Forge](https://forge.puppet.com/example42/apache)
 
 ###Download Puppet Module
 
