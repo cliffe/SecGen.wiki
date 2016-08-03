@@ -1,39 +1,37 @@
-## First time set-up
-### Download SecGen
-SecGen can be downloaded from the github repository at <https://github.com/cliffe/SecGen>
+## Table of Contents
+[Clone the repository](#clone-the-repository)  
+[Install the dependencies](#install-the-dependencies)  
+[Run Bundler](#run-bundler)  
+[](#)  
 
-### Navigate to the directory containing SecGen
-Use either the command prompt or linux terminal to navigate to the directory containing SecGen.
-Enter the SecGen directory
+## Clone the repository
+The most active repository for SecGen development is here at github.com/cliffe/secgen and can be downloaded with:
+`git clone https://github.com/cliffe/secgen`
 
-### Ensure ruby is installed
-Ensure ruby is installed by using the command ruby --version, check your version of ruby is compatible with SecGen.
-(Currently ruby > ... is supported). <--- TODO 
-If ruby is not installed, instructions on how to install it can be found at <https://www.ruby-lang.org/en/downloads/>.
+## Install the dependencies
+SecGen requires the following pieces of software to run:
 
-### Ensure virtualbox is installed
-Ensure virtualbox is installed and verify the version number is compatible with SecGen.
-(Currently virtualbox > ... is supported). <--- TODO
-If virtualbox is not installed, instructions on how to install it can be found at <https://www.virtualbox.org/wiki/Downloads>.
+Ruby: https://www.ruby-lang.org/en/
+Vagrant: http://www.vagrantup.com/
+VirtualBox: https://www.virtualbox.org/
+Nokogiri: http://nokogiri.org/tutorials/installing_nokogiri.html
+Puppet: http://puppet.com/
 
-### Ensure vagrant is installed
-Ensure vagrant is installed by using the command vagrant --version, check your version of vagrant is compatible with SecGen.
-(Currently vagrant > ... is supported). <--- TODO
-If vagrant is not installed, instructions on how to install it can be found at <https://www.vagrantup.com/downloads.html>.
+Example of an install on ubuntu:
+`sudo apt-get install ruby-dev zlib1g-dev liblzma-dev build-essential patch vagrant virtualbox`
 
-### Ensure bundler is installed
-Execute the command 'gem install bundle' to install bundler.
+## Run bundler
 
-### Execute the bundle installer
-Execute the command 'bundle install' to install all necessary gems for SecGen.
-If an error occurs to download another package, e.g. zlib1g-dev or liblzma-dev install it via the distro's package manager.
+Some of the dependencies can be installed using ruby's bundler, a gem / version management tool. A full list of the ruby dependencies can be found in the [Gemfile](https://github.com/cliffe/SecGen/blob/master/Gemfile)
 
-### Now you are ready to run SecGen
-After all necessary software and packages have been installed they should not have to be installed again, only kept up to date.
+`gem install bundle`
+`bundle install`
 
-## What do I do next
-When all software prerequisites have been installed you can test SecGen is working via the command 'ruby secgen.rb run'.
-The command 'ruby secgen.rb run' will run the default scenario and will generate a randomised virtual machine.
+## Running SecGen
+When all software prerequisites have been installed you can run SecGen with the following command:
+`ruby secgen.rb run`
+
+This will run SecGen with the [default scenario](https://github.com/cliffe/SecGen/blob/master/scenarios/default_scenario.xml) and will generate a randomised virtual machine.
 
 ## More information
 For more information on using SecGen and its arguments visit the page [Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments).
