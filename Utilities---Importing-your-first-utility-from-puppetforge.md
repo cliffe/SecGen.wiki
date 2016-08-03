@@ -51,7 +51,7 @@ The puppet manifest should call the class for the module, this will differ betwe
     class { 'python': }
 
 ### SecGen_Metadata.xml
-The SecGen metadata is used to store information about the puppet module that is used in the SecGen module selection process, see the current [XML Schema](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#services) for an up-to-date representation as to what this should look like.
+The SecGen metadata is used to store information about the puppet module that is used in the SecGen module selection process, see the current [XML Schema](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#utilities) for an up-to-date representation as to what this should look like.
 
 ### Testing the module
 The module can be tested by strictly specifying that this module be included in the scenario.xml
