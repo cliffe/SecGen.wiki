@@ -1,7 +1,7 @@
 Welcome to the SecGen wiki!  
-_Caution: This wiki is still in development, therefore some parts may not be fully updated, finished or may be missing information_
 
-##[SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
+## Home
+[SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
 ## Usage
 ### Getting started
