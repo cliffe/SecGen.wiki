@@ -1,16 +1,13 @@
 Welcome to the SecGen wiki!  
 _Caution: This wiki is still in development, therefore some parts may not be fully updated, finished or may be missing information_
 
-##SecGen overview
-[SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
+##[SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
 ## Usage
 ### Getting started
 [Getting started](https://github.com/cliffe/SecGen/wiki/Getting-started-with-SecGen)  
 [Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments)
-
-### Scenarios
-[SecGen Scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios)
+[Scenarios](https://github.com/cliffe/SecGen/wiki/Scenarios)
 
 ## Module development guides
 ### Overview 
