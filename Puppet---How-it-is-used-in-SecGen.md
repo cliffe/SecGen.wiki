@@ -1,1 +1,0 @@
-Puppet - How it is used in SecGen
