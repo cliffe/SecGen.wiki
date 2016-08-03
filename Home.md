@@ -30,5 +30,4 @@ Welcome to the SecGen wiki!
 
 ## More reading
 [Git workflow guide](https://docs.google.com/document/d/1wy96CR-OniA3jfsq2MshnfoaWvXTkczfsSuYGQ_HLPY/edit?usp=sharing)  
-[Other links for extra reading](https://github.com/cliffe/SecGen/wiki/Other-links-for-extra-reading)  
 [SecGen glossary](https://github.com/cliffe/SecGen/wiki/SecGen-glossary)
