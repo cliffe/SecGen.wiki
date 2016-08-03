@@ -1,4 +1,9 @@
-## Simple Usage
+## Table of Contents
+[Simple usage](#simple-usage)  
+[Main arguments](#main-arguments)  
+[In development](#in-development)  
+
+## Simple usage
 ```
    ruby SecGen.rb [--options] <command>
 ```
