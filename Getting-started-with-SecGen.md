@@ -36,4 +36,4 @@ This will run SecGen with the [default scenario](https://github.com/cliffe/SecGe
 
 ## More information
 For more information on using SecGen and its arguments visit the page [Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments).  
-Or for information on how to generate new and custom scenarios please visit the page [SecGen scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios).
+For information on how to generate new and custom scenarios please visit the page [SecGen scenarios](https://github.com/cliffe/SecGen/wiki/SecGen-scenarios).
