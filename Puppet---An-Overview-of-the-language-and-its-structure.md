@@ -1,1 +1,0 @@
-# Puppet - An Overview of the language and its structure
