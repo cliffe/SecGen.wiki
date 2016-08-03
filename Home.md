@@ -23,11 +23,11 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 ### Module types
-[Baseboxes](https://github.com/cliffe/SecGen/wiki/Baseboxes---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Networks](https://github.com/cliffe/SecGen/wiki/Networks---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Services](https://github.com/cliffe/SecGen/wiki/Services---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Utilities](https://github.com/cliffe/SecGen/wiki/Utilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Vulnerabilities](https://github.com/cliffe/SecGen/wiki/Vulnerabilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Baseboxe Modules](https://github.com/cliffe/SecGen/wiki/Baseboxes---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Network Modules](https://github.com/cliffe/SecGen/wiki/Networks---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Service Modules](https://github.com/cliffe/SecGen/wiki/Services---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Utility Modules](https://github.com/cliffe/SecGen/wiki/Utilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Vulnerability Modules](https://github.com/cliffe/SecGen/wiki/Vulnerabilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
 
 ### Importing modules
 [Baseboxes - Importing your first basebox](https://github.com/cliffe/SecGen/wiki/Baseboxes---Importing-your-first-basebox)  
