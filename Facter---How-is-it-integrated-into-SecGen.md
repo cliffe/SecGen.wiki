@@ -1,1 +1,0 @@
-Facter - How is it integrated into SecGen
