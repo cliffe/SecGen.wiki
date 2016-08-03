@@ -1,6 +1,6 @@
 Welcome to the SecGen wiki!  
 
-[SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
+[SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)  
 
 ## Usage
 [Getting started](https://github.com/cliffe/SecGen/wiki/Getting-started-with-SecGen)  
