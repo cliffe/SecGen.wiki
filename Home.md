@@ -23,10 +23,10 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 ### Module types
-[Baseboxes](https://github.com/cliffe/SecGen/wiki/Baseboxes)
-[Network Modules](https://github.com/cliffe/SecGen/wiki/Network-Modules)
-[Service Modules](https://github.com/cliffe/SecGen/wiki/Service-Modules)
-[Utility Modules](https://github.com/cliffe/SecGen/wiki/Utility-Modules)
+[Baseboxes](https://github.com/cliffe/SecGen/wiki/Baseboxes)  
+[Network Modules](https://github.com/cliffe/SecGen/wiki/Network-Modules)  
+[Service Modules](https://github.com/cliffe/SecGen/wiki/Service-Modules)  
+[Utility Modules](https://github.com/cliffe/SecGen/wiki/Utility-Modules)  
 [Vulnerability Modules](https://github.com/cliffe/SecGen/wiki/Vulnerability-Modules)
 
 ### Importing modules
