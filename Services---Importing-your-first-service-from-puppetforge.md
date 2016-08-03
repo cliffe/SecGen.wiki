@@ -1,1 +1,56 @@
-Services - Importing your first service from puppetforge
+SecGen uses Puppet to provision its modules to the generated virtual machine. This guide will detail the development process and provisioning of the [Apache puppet module found on the Puppet Forge](https://forge.puppetlabs.com/example42/apache)
+
+###Download Puppet Module
+
+Puppet modules can be found on the [Puppet Forge](https://forge.puppetlabs.com/) - The example used in this tutorial is example42/apache.
+
+First, download the puppet module to your development machine
+
+    wget https://forgeapi.puppetlabs.com/v3/files/example42-apache-2.1.12.tar.gz
+
+Next, create a directory in the correct directory path for your selected module, in this case we will be installing a secure services, so it will be under the /services directory.
+
+Since this service is a new type of service, the http subdirectory will be created
+
+    mkdir -p SecGen/modules/services/unix/http/apache
+
+Next, unzip the contents of the puppet module downloaded earlier, into the newly created directory
+
+    tar -xvf example42-apache-2.1.12.tar.gz -C ~/@sourcecode/SecGen/modules/services/unix/http/apache/module
+
+Now your services directory structure should look something like this
+
+    /SecGen
+        /modules
+          /services
+              /unix
+                 /http
+                    /apache
+                       /module
+                          /example42-apache-2.1.12
+                                /lib
+                                /spec
+                                /manifests
+                                /templates
+                                /tests
+
+###Manifest file
+
+In order to execute the module, a manifest file will need to be created, this manifest should have the same name as the module.
+
+The puppet manifest should call the class for the module, this will differ between puppet modules and is usually included in the module documentation, for this example, we are going to install apache with the default configuration
+
+    class { "apache": }
+
+
+###SecGen_Metadata.xml
+
+The SecGen metadata is used to store information about the puppet module that is used in the SecGen module selection process, see the current [XML Schema](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#services) for an up-to-date representation as to what this should look like.
+
+###Testing the module
+
+The module can be tested by strictly specifying that this module be included in the scenario.xml
+
+    <service type="http" name="example42-apache-2.1.12"></service>
+
+When SecGen is run, there should be some verbose output from vagrant specifying that the apache server has been installed and started.
