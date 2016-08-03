@@ -1,11 +1,10 @@
 # SecGen overview
 
 # Table of Contents
-[What is SecGen?](#what-is-secgen) 
-[What problem does SecGen solve?](#what-problem-does-secgen-solve)
-[How does SecGen work?](#how-does-secgen-work)
+[What is SecGen?](#what-is-secgen)  
+[What problem does SecGen solve?](#what-problem-does-secgen-solve)  
+[How does SecGen work?](#how-does-secgen-work)  
 [Planned future development](#planned-future-development)
-
 
 ## What is SecGen?
 
