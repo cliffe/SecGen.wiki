@@ -10,13 +10,6 @@ Scenarios are an XML representation of a configuration of machine(s) for SecGen 
 ### The default scenario
 The [default scenario](https://github.com/cliffe/SecGen/tree/master/scenarios/default_scenario.xml) is run when no other scenario is specified. If a command line argument fails or is not completed properly SecGen will fall-back to using the default scenario.
 
-This scenario creates a system called 'storage_server' which uses a linux base with two vulnerabilities, one service and a network.
-
-### Custom scenarios
-Custom scenarios can be created to give more personalised virtual machines.
-However, if immediate virtual machine generation is needed, SecGen contains pre-built custom scenarios that can be used.
-
-This is the default scenario that can be used as a template for building custom scenarios.
 ```xml
 <?xml version="1.0"?>
 <scenario xmlns="http://www.github/cliffe/SecGen/scenario"
@@ -26,7 +19,7 @@ This is the default scenario that can be used as a template for building custom 
 	<system>
 		<system_name>storage_server</system_name>
 		<base platform="linux"/>
-		<!--<service type="httpd"/>-->
+
 		<vulnerability privilege="user" access="remote" />
 		<vulnerability privilege="root" access="local" />
 		<service/>
@@ -36,3 +29,14 @@ This is the default scenario that can be used as a template for building custom 
 </scenario>
 ```
 
+This scenario creates a system called 'storage_server' which uses a linux base with two vulnerabilities, a remote one which gives user privileges and a local vulnerability which gives root privileges, one service and a private network which uses dhcp.
+
+A System can have Modules, which can be of the type [Base](https://github.com/cliffe/SecGen/wiki/Basebox), [Network](https://github.com/cliffe/SecGen/wiki/Network-Modules), [Service](https://github.com/cliffe/SecGen/wiki/Service-Modules), [Utility](https://github.com/cliffe/SecGen/wiki/Utility-Modules) or [Vulnerability](https://github.com/cliffe/SecGen/wiki/Vulnerability-Modules).
+
+## 
+
+SecGen allows for specifying which modules you require with varying degrees of granularity. In the above example 
+
+You can use a specific module by using the name or the module path:
+``
+``
