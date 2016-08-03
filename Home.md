@@ -1,6 +1,5 @@
 Welcome to the SecGen wiki!  
 
-## Home
 [SecGen overview](https://github.com/cliffe/SecGen/wiki/SecGen-Overview)
 
 ## Usage
