@@ -1,4 +1,3 @@
-SecGen contains many command line arguments to increase its functionality and to make it more accessible and user friendly.
 ## Simple Usage
 ```
    ruby SecGen.rb [--options] <command>
