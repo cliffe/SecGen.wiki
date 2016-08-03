@@ -32,8 +32,10 @@ The utilities folder is structured as shown below:
       /{utility_name_#2}
 
 Where:
-{utility_type} represents a respective utility type, e.g. languages or firewall
-{utility_name} represents a respective utility module root directory, e.g. java or iptables
+{utility_type}:  
+respective utility type, e.g. languages or firewall
+{utility_name}:  
+respective utility module root directory, e.g. java or iptables
 ```
 
 A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
