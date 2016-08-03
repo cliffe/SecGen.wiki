@@ -1,10 +1,12 @@
 # SecGen overview
 
 # Table of Contents
-[What is SecGen?](#what-is-secgen)
-What problem does SecGen solve?
-How does it work?
-Planned future development
+[What is SecGen?](#what-is-secgen) 
+[What problem does SecGen solve?]()
+[How does SecGen work?]()
+[Planned future development]()
+
+
 ## What is SecGen?
 
 SecGen, or Security Scenario Generator, is a platform for creating vulnerable virtual machine targets for practising and learning penetration testing techniques against. 
@@ -17,7 +19,7 @@ Computer Security beginners often cut their teeth on pre-built virtual machine b
 
 Although pre-built boxes benefit students' extra-curricular learning, the fact they are well documented poses a problem for use in formal education. Professors and lecturers time is generally stretched thin and vetting potential candidate boxes for use in an assignment is time which could be better spent elsewhere.
 
-## How does it work?
+## How does SecGen work?
 
 SecGen aims to solve this issue by introducing a random element into the content of the boxes generated. The modular nature of the services and vulnerabilities contained within SecGen means there can be a great number of different configurations.
 
