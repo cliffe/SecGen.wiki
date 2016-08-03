@@ -1,12 +1,17 @@
 # SecGen overview
 
+# Table of Contents
+[What is SecGen?](##What is SecGen?)
+What problem does SecGen solve?
+How does it work?
+Planned future development
 ## What is SecGen?
 
 SecGen, or Security Scenario Generator, is a platform for creating vulnerable virtual machine targets for practising and learning penetration testing techniques against. 
 
 The application is written in [Ruby](https://www.ruby-lang.org/en/) makes use of [Vagrant](https://www.vagrantup.com/) and [Puppet](https://puppet.com/) in order to create and configure the virtual machines.
 
-## What problem does SecGen solve
+## What problem does SecGen solve?
 
 Computer Security beginners often cut their teeth on pre-built virtual machine boxes, such as [Metasploitable2](https://sourceforge.net/projects/metasploitable/files/Metasploitable2/) or those found at [vulnhub](https://www.vulnhub.com/). Boxes like this are great for self directed learning and are generally well documented with plenty of solutions and walk-through guides available online. 
 
