@@ -33,7 +33,6 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [Baseboxes - Importing your first basebox](https://github.com/cliffe/SecGen/wiki/Baseboxes---Importing-your-first-basebox)  
 [Services - Importing your first service from puppetforge](https://github.com/cliffe/SecGen/wiki/Services---Importing-your-first-service-from-puppetforge)  
 [Utilities - Importing your first utility from puppetforge](https://github.com/cliffe/SecGen/wiki/Utilities---Importing-your-first-utility-from-puppetforge)  
-[Create a SecGen Service Module from an existing puppet module](https://github.com/cliffe/SecGen/wiki/Creating-a-SecGen-service-module-from-an-existing-Puppet-module)
 
 ### Custom modules
 [Baseboxes - How to create custom baseboxes for SecGen](https://github.com/cliffe/SecGen/wiki/Baseboxes---How-to-create-custom-baseboxes-for-SecGen)  
