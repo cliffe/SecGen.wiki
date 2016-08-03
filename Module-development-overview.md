@@ -1,3 +1,12 @@
+## Table of contents
+[What are modules?](#what-are-modules)  
+[Module structure](#module-structure)   
+[]()  
+[]()  
+[]()  
+[]()  
+
+
 ## What are modules?
 Modules are directories filled with different types of files with the same overriding structure that is a modified version of the puppet structure, (more on the puppet structure and puppet in general can be found [here](https://github.com/cliffe/SecGen/wiki/Puppet---An-Overview-of-the-language-and-its-structure)).  
 
@@ -22,7 +31,7 @@ Modules are stored within the modules directory in one of the module types, the 
       /vulnerabilities
 ```
 
-## So what structure do modules take?
+## Module structure
 Each module has the same overall structure although some files and directories are not always required.
 The structure is as follows:
 ```
@@ -46,7 +55,7 @@ The structure is as follows:
 
 {module_name} should be replaced by the name of the module
 ```
-## Which of these do I really need?
+## Essential files
 There are three items that **always** need to be in the module, these are the main {module_name} directory,{module_name.pp} and secgen_metadata.xml.
 
 ## What do each of the directories stand for?
