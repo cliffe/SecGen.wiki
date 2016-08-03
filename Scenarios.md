@@ -1,9 +1,9 @@
-Table of Contents
-[Overview](#overview)
-[The default scenario](#the-default-scenario)
-[Scenario breakdown](#scenario-breakdown)
-[Specifying attributes](#specifying-attributes)  
-[Choosing a specific module](#choosing-a-specific-module)
+##Table of Contents
+[Overview](#overview)  
+[The default scenario](#the-default-scenario)  
+[Scenario breakdown](#scenario-breakdown)  
+[Specifying attributes](#specifying-attributes)    
+[Choosing a specific module](#choosing-a-specific-module)  
 
 ## Overview
 Scenarios are an XML representation of a configuration of machine(s) for SecGen to generate. This is where the user specifies which base boxes, networks, services, utilities and vulnerabilities they would like to use. There are many [example scenarios](https://github.com/cliffe/SecGen/tree/master/scenarios/simple_examples) availible for use.
