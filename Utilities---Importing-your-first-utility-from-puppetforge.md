@@ -1,5 +1,7 @@
 SecGen uses Puppet to provision its modules to the generated virtual machine. This guide will detail the development process and provisioning of the [Python puppet module found on the Puppet Forge](https://forge.puppet.com/zleslie/python)
 
+Although this tutorial uses the linux terminal, other ways exists of doing the same steps. Allowing for terminal commands however, removes software and gui requirements for users. 
+
 ### Download Puppet Module
 Puppet modules can be found on the [Puppet Forge](https://forge.puppet.com/) - The example used in this tutorial is zlieslie/python.
 
