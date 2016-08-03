@@ -1,7 +1,7 @@
 # SecGen overview
 
 # Table of Contents
-[What is SecGen?](#What is SecGen?)
+[What is SecGen?](#what-is-secgen)
 What problem does SecGen solve?
 How does it work?
 Planned future development
