@@ -20,14 +20,14 @@ _Caution: This wiki is still in development, therefore some parts may not be ful
 [Module licensing - How to avoid precarious situations](https://github.com/cliffe/SecGen/wiki/Module-licensing---How-to-avoid-precarious-situations)
 
 ### Schemas
-[SecGen Schemas - What are they and how to they relate to secgen_metadata.xml and scenario files](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
+[SecGen Schemas](https://github.com/cliffe/SecGen/wiki/SecGen-schemas)
 
 ### Module types
-[Baseboxes - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Baseboxes---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Networks - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Networks---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Services - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Services---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Utilities - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Utilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
-[Vulnerabilities - An Overview (What are they and how are they used in SecGen)](https://github.com/cliffe/SecGen/wiki/Vulnerabilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Baseboxes](https://github.com/cliffe/SecGen/wiki/Baseboxes---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Networks](https://github.com/cliffe/SecGen/wiki/Networks---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Services](https://github.com/cliffe/SecGen/wiki/Services---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Utilities](https://github.com/cliffe/SecGen/wiki/Utilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
+[Vulnerabilities](https://github.com/cliffe/SecGen/wiki/Vulnerabilities---An-Overview-(What-are-they-and-how-are-they-used-in-SecGen))  
 
 ### Importing modules
 [Baseboxes - Importing your first basebox](https://github.com/cliffe/SecGen/wiki/Baseboxes---Importing-your-first-basebox)  
