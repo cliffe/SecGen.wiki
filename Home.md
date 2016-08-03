@@ -5,7 +5,7 @@ Welcome to the SecGen wiki!
 ## Usage
 ### Getting started
 [Getting started](https://github.com/cliffe/SecGen/wiki/Getting-started-with-SecGen)  
-[Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments)
+[Command line arguments](https://github.com/cliffe/SecGen/wiki/Command-line-arguments)  
 [Scenarios](https://github.com/cliffe/SecGen/wiki/Scenarios)
 
 ## Module development guides
