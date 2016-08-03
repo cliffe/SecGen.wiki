@@ -1,5 +1,3 @@
-# SecGen overview
-
 # Table of Contents
 [What is SecGen?](#what-is-secgen)  
 [What problem does SecGen solve?](#what-problem-does-secgen-solve)  
