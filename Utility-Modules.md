@@ -1,3 +1,15 @@
+## Table of contents
+* [What are utilities?](#what-are-services)  
+* [What are utility modules?](#what-are-service-modules) 
+* [Where do secure network socket services go?](#where-do-secure-network-socket-services-go) 
+* [Where are utility modules stored?](#where-are-utility-modules-stored)  
+* [How is the utility directory structured?](#how-is-the-utility-directory-structured)  
+* [What do utility modules actually contain?](#what-do-utility-modules-actually-contain)  
+* [What does secgen_metadata.xml actually contain?](#what-does-secgen_metadataxml-actually-contain)  
+* [Where can I get new utility modules from?](#where-can-i-get-new-service-modules-from)  
+* [How do I import utilities from puppetforge?](#how-do-i-import-utilities-from-puppetforge)
+* [How do I create my own utility modules](#how-do-i-create-my-own-service-modules)
+
 ## What are utilities?
 Utilities, in relation to SecGen, are secure programs that are not linked to a network service socket.  
 Utilities refer to programs that add extra depth to the generated image, for example Java or Wireshark.
@@ -7,6 +19,9 @@ Utility modules are SecGen modules that install and configure secure utilities o
 Unlike services, utilities are not installed on network service sockets, thus can only be accessed from within the generated machine itself.  
 Utility modules are created to add more depth and complexity to generated machines, as well as ensuring the installed utilities do not inherently create more vulnerabilities. 
 
+## Where do secure network socket services go?
+Networked services can be found in the service modules directory.
+
 ## Where are utility modules stored?
 Utility modules are stored in the utilities directory, a simplified SecGen file structure to the utilities directory is below:
 ```
@@ -14,9 +29,6 @@ Utility modules are stored in the utilities directory, a simplified SecGen file 
   /modules
     /utilities
 ```
-
-## Where can I get new utility modules from?
-New utility modules can be created via importing puppet modules from places like [puppetforge](https://forge.puppet.com/), and then modifying them into [SecGen's module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).
 
 ## What do utility modules actually contain?
 The utilities folder is structured as shown below:
@@ -110,8 +122,10 @@ Utility secgen_metadata.xml file with all available values
 ```
 A template structure of the utility modules secgen_metadata.xml can be found [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#utilities). 
 
-## Importing your first utility module from puppetforge 
+## Where can I get new utility modules from?
+New utility modules can be created via importing puppet modules from places like [puppetforge](https://forge.puppet.com/), and then modifying them into [SecGen's module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).
 
+## How do I import utilities from puppetforge?  
 SecGen uses Puppet to provision its modules to the generated virtual machine. This guide will detail the development process and provisioning of the [Python puppet module found on the Puppet Forge](https://forge.puppet.com/zleslie/python)
 
 Although this tutorial uses the linux terminal, other ways exists of doing the same steps. Allowing for terminal commands however, removes software and gui requirements for users. 
@@ -177,3 +191,5 @@ or
     <utility module_path="modules/utilities/unix/languages/python"></utility>
 
 When SecGen is run, there should be some verbose output from vagrant specifying that python has been installed.
+
+## How do I create my own utility modules
