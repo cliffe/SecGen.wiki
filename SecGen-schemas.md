@@ -1,4 +1,15 @@
-## SecGen currently has 6 schemas:
+## Table of Contents
+* [SecGen schema files](#secgen-schema-files)
+* [Where are the schemas found](#where-are-the-schemas-found)
+* [What do the schemas actually do?](#what-do-the-schemas-actually-do)
+* [Base schema](#base-schema)
+* [Network schema](#network-schema)
+* [Service schema](#service-schema)
+* [Utility schema](#utility-schema)
+* [Vulnerability schema](#vulnerability-schema)
+
+## SecGen schema files
+SecGen currently has 6 schemas:
 1. base_metadata_schema.xsd
 1. network_metadata_schema.xsd
 1. scenario_schema.xsd
@@ -13,7 +24,7 @@ All schemas can be found under the directory SecGen/lib/schemas/.
 Schemas ensures all secgen_metadata.xml files and scenario files have a valid structure with valid values.
 Each schema validates the structure of the corresponding XML tag, e.g. the base_metadata_schema.xsd schema ensures the &lt;base&gt; contains the correct base structure.
 
-## Bases
+## Base schema
 Minimal bases secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
@@ -83,7 +94,7 @@ All values for bases secgen_metadata.xml file
       </requires>
 </base>
 ```
-## Networks
+## Network schema
 Minimal network secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
@@ -123,7 +134,7 @@ All values network secgen_metadata.xml file
         </conflict>
 </network>
 ```
-## Services
+## Service schema
 Minimal service secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
@@ -190,7 +201,7 @@ All values services secgen_metadata.xml file
          </requires>
 </services>
 ```
-## Utilities
+## Utility schema
 Minimal utility secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
@@ -257,7 +268,7 @@ Utility secgen_metadata.xml file with all available values
          </requires>
 </utility>
 ```
-## Vulnerabilities
+## Vulnerability schema
 Minimal vulnerability secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
