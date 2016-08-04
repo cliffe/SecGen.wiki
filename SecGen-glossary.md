@@ -1,1 +1,2 @@
-SecGen glossary
+## Table of Contents
+## SecGen glossary
