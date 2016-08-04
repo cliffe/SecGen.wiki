@@ -4,7 +4,7 @@
 * [Where do secure non network socket services go?](#where-do-secure-non-network-socket-services-go) 
 * [Where are service modules stored?](#where-are-service-modules-stored)  
 * [How is the service directory structured?](#how-is-the-services-directory-structured)  
-* [What do service modules actually contain?](#what-do-services-modules-actually-contain)  
+* [What do service modules actually contain?](#what-do-service-modules-actually-contain)  
 * [What does secgen_metadata.xml actually contain?](#what-does-secgen_metadataxml-actually-contain)  
 * [Where can I get new service modules from?](#where-can-i-get-new-service-modules-from)  
 * [How do I import services from puppetforge?](#how-do-i-import-services-from-puppetforge)
