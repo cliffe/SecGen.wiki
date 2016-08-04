@@ -1,3 +1,15 @@
+## Table of contents
+* [What are services?](#what-are-services)  
+* [What are service modules?](#what-are-service-modules) 
+* [Where do secure non network socket services go?](#where-do-secure-non-network-socket-services-go) 
+* [Where are service modules stored?](#where-are-service-modules-stored)  
+* [How is the service directory structured?](#how-is-the-services-directory-structured)  
+* [What do service modules actually contain?](#what-do-services-modules-actually-contain)  
+* [What does secgen_metadata.xml actually contain?](#what-does-secgen_metadataxml-actually-contain)  
+* [Where can I get new service modules from?](#where-can-i-get-new-service-modules-from)  
+* [How do I import services from puppetforge?](#how-do-i-import-services-from-puppetforge)
+* [How do I create my own service modules](#how-do-i-create-my-own-service-modules)
+
 ## What are services?
 Services, in relation to SecGen, are secure programs that are linked to a network service socket.  
 
@@ -17,22 +29,51 @@ Service modules are stored in the services directory, a simplified SecGen file s
     /services
 ```
 
-## Where can I get new service modules from?
-New service modules can be created via importing puppet modules from places like [puppetforge](https://forge.puppet.com/) and modifying them into [SecGen's module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).
-
-## What do service modules actually contain?
+## How is the services directory structured?
 The services folder is structured as shown below:
 ```
 /services
   /unix
     /{service_type}
-      /{service_name_#1}
-      /{service_name_#2}
+      /{service_name}
+      /{service_name}
   /windows
     /{service_type}
-      /{service_name_#1}
-      /{service_name_#2}
+      /{service_name}
+      /{service_name}
+
+{service_type}:  
+The service module type, e.g. http
+  
+{service_name}:  
+The name of the service module
 ```
+
+## What do service modules actually contain?
+Service modules have the following structure:
+```
+/{service_name}
+  /examples
+    /...
+  /files
+    /example.file
+  /lib
+    /...
+  /manifests
+    /install.pp
+    /config.pp
+    /service.pp
+  /spec
+    /...
+  /templates
+    /example.erb
+  /{service_name}.pp
+  /secgen_metadata.xml
+
+{service_name}:  
+The name of the service module
+```
+More information on the different files and directories plus how they are used can be found in the [module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview#module-structure). 
 
 A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
 
@@ -106,7 +147,10 @@ All values services secgen_metadata.xml file
 ```
 The structure of the service modules secgen_metadata.xml can be found [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#services). 
 
-## Importing your first service from puppetforge
+## Where can I get new service modules from?
+New service modules can be created via importing puppet modules from places like [puppetforge](https://forge.puppet.com/) and modifying them into [SecGen's module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).
+
+## How do I import services from puppetforge?
 
 SecGen uses Puppet to provision its modules to the generated virtual machine. This guide will detail the development process and provisioning of the [Apache puppet module found on the Puppet Forge](https://forge.puppet.com/example42/apache)
 
@@ -177,3 +221,5 @@ or
 
 
 When SecGen is run, there should be some verbose output from vagrant specifying that the apache server has been installed and started.
+
+## How do I create my own service modules
