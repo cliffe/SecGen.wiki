@@ -50,6 +50,48 @@ An example using host_only networks is shown below:
       \secgen_metadata.xml
 ```
 
+## What does secgen_metadata.xml actually contain?
+The secgen_metadata.xml files for the network modules are based on following structure:  
+Minimal network secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+<network xmlns="http://www.github/cliffe/SecGen/network"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/network">
+	
+         <name>“”</name>
+         <author>“”</author>
+         <module_license>MIT // Apache v2 // GPLv3</module_license>
+         <description>“”</description>
+         <type>public_network // private_network</type>
+         <range>***.***.***.*** where * is 0-9</range>
+</network>
+```
+
+All values network secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+<network xmlns="http://www.github/cliffe/SecGen/network"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.github/cliffe/SecGen/network">
+
+	<name>“”</name>
+	<author>“”</author>
+	<module_license>MIT // Apache v2 // GPLv3</module_license>
+	<description>“”</description>
+	<type>public_network // private_network</type>
+	<range>***.***.***.*** where * is 0-9</range>
+	<conflict>
+	        <name>“”</name>
+	        <author>“”</author>
+        	<module_license>“”</module_licence>
+        	<description>“”</description>
+	        <type>“”</type>
+        	<range>“”</range>
+        </conflict>
+</network>
+```
+
 For in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#networks).
 
 ## Where can I get more information on creating network modules?
