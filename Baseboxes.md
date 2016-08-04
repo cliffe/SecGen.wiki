@@ -30,6 +30,79 @@ The module structure for base modules is:
   \{module_#2_name}
     \secgen_metadata.xml
 ```
+
+## What does secgen_metadata.xml actually contain?
+The secgen_metadata.xml files for the base modules are based on following structure:  
+Minimal bases secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+
+<base xmlns="http://www.github/cliffe/SecGen/base"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.github/cliffe/SecGen/base">
+      
+      <name>“”</name>
+      <author>“”</author>
+      <module_licence>MIT // Apache v2 // GPLv3</module_licence>
+      <description>“”</description>
+      <type>server // desktop // cli</type>
+      <platform>“”</platform>
+      <distro>“”</distro>
+      <url>“”</url>
+</base>
+```
+All values for bases secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+
+<base xmlns="http://www.github/cliffe/SecGen/base"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.github/cliffe/SecGen/base">
+
+      <name>“”</name>
+      <author>“”</author>
+      <module_licence>MIT // Apache v2 // GPLv3</module_licence>
+      <description>“”</description>
+      <type>server // desktop // cli</type>
+      <platform>“”</platform>
+      <distro>“”</distro>
+      <url>“”</url>
+      <reference>“”</reference>
+      <software_name>“”</software_name>
+      <software_licence>“”</software_licence>
+
+      <conflict>
+            <module_path>“”</module_path>
+            <name>“”</name>
+            <author>“”</author>
+            <module_licence>“”</module_licence>
+            <description>“”</description>
+            <type>“”</type>
+            <platform>linux // unix // windows</platform>
+            <distro>“”</distro>
+            <url>“”</url>
+            <vagrantbase>“”</vagrantbase>
+            <reference>“”</reference>
+            <software_licence>“”</software_licence>
+      </conflict>
+
+      <requires>
+            <module_path>“”</module_path>
+            <name>“”</name>
+            <author>“”</author>
+            <module_licence>“”</module_licence>
+            <description>“”</description>
+            <type>“”</type>
+            <platform>linux // unix // windows</platform>
+            <distro>“”</distro>
+            <url>“”</url>
+            <vagrantbase>“”</vagrantbase>
+            <reference>“”</reference>
+            <software_licence>“”</software_licence>
+      </requires>
+</base>
+```
+
 For in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases).
 
 ### Why do I need to import my own basebox?
