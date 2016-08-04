@@ -1,11 +1,11 @@
 ## Table of contents
-[What are network modules?](#what-are-network-modules)  
-[How are network modules used in SecGen?](#how-are-network-modules-used-in-secgen)  
-[Why are network modules useful?](#why-are-network-modules-useful)  
-[Where can I get new network modules from?](#where-can-i-get-new-network-modules-from)  
-[What do network modules actually contain?](#what-do-network-modules-actually-contain)  
-[What does secgen_metadata.xml actually contain?](#what-does-secgen_metadataxml-actually-contain)  
-[Where can I get more information on creating network modules](#where-can-i-get-more-information-on-creating-network-modules)
+* [What are network modules?](#what-are-network-modules)  
+* [How are network modules used in SecGen?](#how-are-network-modules-used-in-secgen)  
+* [Why are network modules useful?](#why-are-network-modules-useful)  
+* [Where can I get new network modules from?](#where-can-i-get-new-network-modules-from)  
+* [What do network modules actually contain?](#what-do-network-modules-actually-contain)  
+* [What does secgen_metadata.xml actually contain?](#what-does-secgen_metadataxml-actually-contain)  
+* [Where can I get more information on creating network modules](#where-can-i-get-more-information-on-creating-network-modules)
 
 **_TODO re-arrange contents and sections to be similar to services, vulnerabilities and utilities modules_**
 
