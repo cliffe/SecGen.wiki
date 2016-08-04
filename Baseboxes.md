@@ -8,6 +8,8 @@
 * [Why not create my own basebox?](#why-not-create-my-own-basebox)
 * [Where can I get more information on creating base modules?](#where-can-i-get-more-information-on-creating-base-modules)
 
+**_TODO re-arrange contents and sections to be similar to services, vulnerabilities and utilities modules_**
+
 ## What are baseboxes?
 Baseboxes are copies of an operating system with all the prerequisite software installed in order for SecGen to function properly.
 
