@@ -39,6 +39,75 @@ respective utility module root directory, e.g. java or iptables
 ```
 
 A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
+
+## What does secgen_metadata.xml actually contain?
+The secgen_metadata.xml files for the utility modules are based on following structure:  
+Minimal utility secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+<utility xmlns="http://www.github/cliffe/SecGen/utility"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/utility">
+
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <platform>linux // unix // windows</platform>
+</utility>
+```
+
+Utility secgen_metadata.xml file with all available values
+```xml
+<?xml version="1.0"?>
+<utility xmlns="http://www.github/cliffe/SecGen/utility"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/utility">
+
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <platform>linux // unix // windows</platform>
+  
+         <!--optional details-->
+         <reference>””</reference>
+         <software_name>””</software_name>
+         <software_license>””</software_license>
+         
+         <!--Conflicts ensure no duplicate software installations-->
+         <conflict>
+                  <software_name>””</software_name>
+                  <conflict>
+                  <module_path>””</module_path>
+                  <name>””</name>
+                  <author>””</author>
+                  <module_license>””</module_license>
+                  <description>””</description>
+                  <type>””</type>
+                  <platform>linux // unix // windows</platform>
+                  <reference>””</reference>
+                  <software_name>””</software_name>
+                  <software_license>””</software_licence>
+         </conflict>
+
+         <!--Requires ensures all prerequisite modules installed-->
+         <requires>
+                  <module_path>””</module_path>
+                  <name>””</name>
+                  <author>””</author>
+                  <module_license>””</module_licence>
+                  <description>””</description>
+                  <type>””</type>
+                  <platform>linux // unix // windows</platform>
+                  <reference>””</reference>
+                  <software_name>””</software_name>
+                  <software_license>””</software_license>
+         </requires>
+</utility>
+```
 A template structure of the utility modules secgen_metadata.xml can be found [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#utilities). 
 
 ## Importing your first utility module from puppetforge 
