@@ -1,14 +1,14 @@
 ## Table of contents
-* [What are utilities?](#what-are-services)  
-* [What are utility modules?](#what-are-service-modules) 
+* [What are utilities?](#what-are-utilities)  
+* [What are utility modules?](#what-are-utility-modules) 
 * [Where do secure network socket services go?](#where-do-secure-network-socket-services-go) 
 * [Where are utility modules stored?](#where-are-utility-modules-stored)  
-* [How is the utility directory structured?](#how-is-the-utility-directory-structured)  
+* [How is the utilities directory structured?](#how-is-the-utilities-directory-structured)  
 * [What do utility modules actually contain?](#what-do-utility-modules-actually-contain)  
 * [What does secgen_metadata.xml actually contain?](#what-does-secgen_metadataxml-actually-contain)  
-* [Where can I get new utility modules from?](#where-can-i-get-new-service-modules-from)  
+* [Where can I get new utility modules from?](#where-can-i-get-new-utility-modules-from)  
 * [How do I import utilities from puppetforge?](#how-do-i-import-utilities-from-puppetforge)
-* [How do I create my own utility modules](#how-do-i-create-my-own-service-modules)
+* [How do I create my own utility modules](#how-do-i-create-my-own-utility-modules)
 
 ## What are utilities?
 Utilities, in relation to SecGen, are secure programs that are not linked to a network service socket.  
@@ -30,25 +30,51 @@ Utility modules are stored in the utilities directory, a simplified SecGen file 
     /utilities
 ```
 
-## What do utility modules actually contain?
+## How is the utilities directory structured?
 The utilities folder is structured as shown below:
 ```
 /utilities
   /unix
     /{utility_type}
-      /{utility_name_#1}
-      /{utility_name_#2}
+      /{utility_name}
+      /{utility_name}
   /windows
     /{utility_type}
-      /{utility_name_#1}
-      /{utility_name_#2}
+      /{utility_name}
+      /{utility_name}
 
-Where:
 {utility_type}:  
-respective utility type, e.g. languages or firewall
+The utility module type, e.g. languages
+  
 {utility_name}:  
-respective utility module root directory, e.g. java or iptables
+The name of the utility module
 ```
+
+## What do utility modules actually contain?
+Utility modules have the following structure:
+```
+/{utility_name}
+  /examples
+    /...
+  /files
+    /example.file
+  /lib
+    /...
+  /manifests
+    /install.pp
+    /config.pp
+    /service.pp
+  /spec
+    /...
+  /templates
+    /example.erb
+  /{utility_name}.pp
+  /secgen_metadata.xml
+
+{utility_name}:  
+The name of the utility module
+```
+More information on the different files and directories plus how they are used can be found in the [module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview#module-structure). 
 
 A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
 
