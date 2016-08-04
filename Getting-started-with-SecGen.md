@@ -7,7 +7,9 @@
 
 ## Clone the repository
 The most active repository for SecGen development is here at github.com/cliffe/secgen and can be downloaded with:  
-`git clone https://github.com/cliffe/secgen`
+```
+git clone https://github.com/cliffe/secgen
+```
 
 ## Install the dependencies
 SecGen requires the following pieces of software to run:  
@@ -19,18 +21,23 @@ Nokogiri: http://nokogiri.org/tutorials/installing_nokogiri.html
 Puppet: http://puppet.com  
 
 Example of an install on ubuntu:  
-`sudo apt-get install ruby-dev zlib1g-dev liblzma-dev build-essential patch vagrant virtualbox`
+```
+sudo apt-get install ruby-dev zlib1g-dev liblzma-dev build-essential patch vagrant virtualbox
+```
 
 ## Run bundler
 
 Some of the dependencies can be installed using ruby's bundler, a gem / version management tool. A full list of the ruby dependencies can be found in the [Gemfile](https://github.com/cliffe/SecGen/blob/master/Gemfile). Install and run bundler with the following commands:  
-
-`gem install bundler`  
-`bundle install`  
+```
+gem install bundler  
+bundle install  
+```
 
 ## Running SecGen  
 When all software prerequisites have been installed you can run SecGen with the following command:  
-`ruby secgen.rb run`
+```
+ruby secgen.rb run
+```
 
 This will run SecGen with the [default scenario](https://github.com/cliffe/SecGen/blob/master/scenarios/default_scenario.xml) and will generate a randomised virtual machine.
 
