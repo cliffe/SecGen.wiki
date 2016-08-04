@@ -35,6 +35,75 @@ The services folder is structured as shown below:
 ```
 
 A full overview of SecGen's module structure can be found [here](https://github.com/cliffe/SecGen/wiki/Module-development-overview).  
+
+## What does secgen_metadata.xml actually contain?
+The secgen_metadata.xml files for the service modules are based on following structure:  
+Minimal service secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+<service xmlns="http://www.github/cliffe/SecGen/service"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/service">
+
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <platform>linux // unix // windows</platform>
+</service>
+```
+
+All values services secgen_metadata.xml file
+```xml
+<?xml version="1.0"?>
+<service xmlns="http://www.github/cliffe/SecGen/service"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.github/cliffe/SecGen/service">
+
+         <name>””</name>
+         <author>””</author>
+         <module_license>MIT // Apache v2</module_license>
+         <description>””</description>
+         <type>””</type>
+         <platform>linux // unix // windows</platform>
+  
+         <!--optional details-->
+         <reference>””</reference>
+         <software_name>””</software_name>
+         <software_license>””</software_license>
+         
+         <!--Conflicts ensure no duplicate software installations-->
+         <conflict>
+                  <software_name>””</software_name>
+                  <conflict>
+                  <module_path>””</module_path>
+                  <name>””</name>
+                  <author>””</author>
+                  <module_license>””</module_license>
+                  <description>””</description>
+                  <type>””</type>
+                  <platform>linux // unix // windows</platform>
+                  <reference>””</reference>
+                  <software_name>””</software_name>
+                  <software_license>””</software_licence>
+         </conflict>
+
+         <!--Requires ensures all prerequisite modules installed-->
+         <requires>
+                  <module_path>””</module_path>
+                  <name>””</name>
+                  <author>””</author>
+                  <module_license>””</module_licence>
+                  <description>””</description>
+                  <type>””</type>
+                  <platform>linux // unix // windows</platform>
+                  <reference>””</reference>
+                  <software_name>””</software_name>
+                  <software_license>””</software_license>
+         </requires>
+</services>
+```
 The structure of the service modules secgen_metadata.xml can be found [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#services). 
 
 ## Importing your first service from puppetforge
