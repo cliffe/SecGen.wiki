@@ -25,6 +25,8 @@ Schemas ensures all secgen_metadata.xml files and scenario files have a valid st
 Each schema validates the structure of the corresponding XML tag, e.g. the base_metadata_schema.xsd schema ensures the &lt;base&gt; contains the correct base structure.
 
 ## Base schema
+**_TODO_** Schema file contains **_TODO_**
+
 Minimal bases secgen_metadata.xml file
 ```xml
 <?xml version="1.0"?>
