@@ -1,12 +1,14 @@
 ## Table of contents
-* [What are baseboxes?](#what-are-baseboxes)
-* [How do I use baseboxes in SecGen?](#how-do-i-use-baseboxes-in-secgen)
-* [Where can I get new base modules from?](#where-can-i-get-new-base-modules-from)
-* [What do base modules actually contain?](#what-do-base-modules-actually-contain)
-* [Why do I need to import my own basebox?](#why-do-i-need-to-import-my-own-basebox)
-* [Where will we be importing the basebox from?](#where-will-we-be-importing-the-basebox-from)
-* [Why not create my own basebox?](#why-not-create-my-own-basebox)
-* [Where can I get more information on creating base modules?](#where-can-i-get-more-information-on-creating-base-modules)
+1. [What are baseboxes?](#what-are-baseboxes)  
+1. [How do I use baseboxes in SecGen?](#how-do-i-use-baseboxes-in-secgen)  
+1. [Where are base modules stored?](#where-are-base-modules-stored)  
+1. [What do base modules actually contain?](#what-do-base-modules-actually-contain)  
+1. [Where can I get new base modules from?](#where-can-i-get-new-base-modules-from)  
+1. [Why do I need to import my own baseboxes?](#why-do-i-need-to-import-my-own-baseboxes)  
+1. [Where will we be importing the basebox from?](#where-will-we-be-importing-the-basebox-from)  
+1. [Why not create my own basebox?](#why-not-create-my-own-basebox)  
+1. [Create a custom basebox](#create-a-custom-basebox)  
+1. [Where can I get more information on creating base modules?](#where-can-i-get-more-information-on-creating-base-modules)
 
 **_TODO re-arrange contents and sections to be similar to services, vulnerabilities and utilities modules_**
 
@@ -25,22 +27,16 @@ Base modules are stored in the bases directory, a simplified SecGen file structu
     /bases
 ```
 
-## Where can I get new base modules from?
-Baseboxes are usually downloaded from a remote repository, an example repository that some of the SecGen baseboxes use is <https://atlas.hashicorp.com/boxes/search>.  
-Atlas contains a large selection of baseboxes, however most are biased towards linux.
-The most probable scenario for gaining more windows baseboxes is by creating them yourself, this can also help with licensing, as you can use your own windows licenses or free trials.  
-_Please note: Like all code in SecGen, we do not want non foss (free open source software) licences in SecGen's core code repositories, this is because SecGen will not be able to group the entire code base under a foss license. This doesn't however mean that you can't use other licenses in your local copies, just that we don't want these licenses to touch the main SecGen repositories._
-
 ## What do base modules actually contain?
 Base modules contain all information necessary to spawn the selected basebox into a virtual machine in vagrant.  
 A variation on the [default module structure](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take) is used for base modules.  
 The module structure for base modules is:  
 ```
-\bases
-  \{module_#1_name}
-    \secgen_metadata.xml
-  \{module_#2_name}
-    \secgen_metadata.xml
+/bases
+  /{module_#1_name}
+    /secgen_metadata.xml
+  /{module_#2_name}
+    /secgen_metadata.xml
 ```
 
 ## What does secgen_metadata.xml actually contain?
@@ -115,16 +111,23 @@ All values for bases secgen_metadata.xml file
 </base>
 ```
 
-For in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases).
+For more in depth detail on what secgen_metadata.xml contains, visit [here](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases).
 
-### Why do I need to import my own basebox?
+## Where can I get new base modules from?
+Baseboxes are usually downloaded from a remote repository, an example repository that some of the SecGen baseboxes use is <https://atlas.hashicorp.com/boxes/search>.  
+Atlas contains a large selection of baseboxes, however most are biased towards linux.
+The most probable scenario for gaining more windows baseboxes is by creating them yourself, this can also help with licensing, as you can use your own windows licenses or free trials.  
+_Please note: Like all code in SecGen, we do not want non foss (free open source software) licences in SecGen's core code repositories, this is because SecGen will not be able to group the entire code base under a foss license. This doesn't however mean that you can't use other licenses in your local copies, just that we don't want these licenses to touch the main SecGen repositories._
+
+
+### Why do I need to import my own baseboxes?
 Baseboxes include all Operating system and Distro information, therefore acting as a base to the whole generated system.
 
 ### Where will we be importing the basebox from?  
 Baseboxes can be imported from many sites, the site used in this tutorial is [Atlas by Hashicorp](https://atlas.hashicorp.com).
 
 ### Why not create my own basebox?
-Baseboxes can be simple to make, but complex to optimise, therefore it is recommended to use pre-made baseboxes for secgen. However, as some baseboxes may be hard to find or may not exist, [creating baseboxes](https://github.com/cliffe/SecGen/wiki/Baseboxes---How-to-create-custom-baseboxes-for-SecGen) for Operating Systems like windows may be neccesary.
+Baseboxes can be simple to make, but complex to optimise, therefore it is recommended to use pre-made baseboxes for secgen. However, as some baseboxes may be hard to find or may not exist, [creating baseboxes](#create_a_custom_basebox) for Operating Systems like windows may be neccesary.
 
 ### Steps to importing a basebox
 First log onto [Atlas](https://atlas.hashicorp.com) and find a sufficient basebox, we will be using [ubuntu-16.04-32-puppet](https://atlas.hashicorp.com/puppetlabs/boxes/ubuntu-16.04-32-puppet).
@@ -138,6 +141,9 @@ Next, change to the newly created directory
     cd ~/{path_to_SecGen/SecGen/modules/bases/ubuntu_puppet_32
 
 Then, create the [secgen_metadata.xml](https://github.com/cliffe/SecGen/wiki/SecGen-schemas#bases) file for the basebox.
+
+### Create a custom basebox
+**_TODO_**
 
 ## Where can I get more information on creating base modules?
 More detailed information about the general structure of modules can be found in: [Module development overview](https://github.com/cliffe/SecGen/wiki/Module-development-overview#so-what-structure-do-modules-take).  
