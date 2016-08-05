@@ -1,12 +1,12 @@
 ## Table of Contents
-* [SecGen schema files](#secgen-schema-files)
-* [Where are the schemas found](#where-are-the-schemas-found)
-* [What do the schemas actually do?](#what-do-the-schemas-actually-do)
-* [Base schema](#base-schema)
-* [Network schema](#network-schema)
-* [Service schema](#service-schema)
-* [Utility schema](#utility-schema)
-* [Vulnerability schema](#vulnerability-schema)
+[SecGen schema files](#secgen-schema-files)  
+[Where are the schemas found](#where-are-the-schemas-found)  
+[What do the schemas actually do?](#what-do-the-schemas-actually-do)  
+[Base schema](#base-schema)  
+[Network schema](#network-schema)  
+[Service schema](#service-schema)  
+[Utility schema](#utility-schema)  
+[Vulnerability schema](#vulnerability-schema)
 
 ## SecGen schema files
 SecGen currently has 6 schemas:
