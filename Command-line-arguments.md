@@ -14,6 +14,7 @@
               (defaults to the default scenario)
    --project [output dir], -p [output dir]: directory for the generated project
               (output will default to the default output directory set via --output-dir) <-- Create --output-dir argument
+```
 
 ## Optional arguments
 ```
@@ -28,7 +29,9 @@
               (usually should not be greater then half the number of virtual processors)
    --max-cpu-usage: set the maximum usage of each processor running on the virtual machine
               (number from 0-100, default will be set to 100%)
-
+```
+## Main commands
+```
 command
    --help, -h: shows this usage information
 
