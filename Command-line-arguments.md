@@ -15,6 +15,20 @@
    --project [output dir], -p [output dir]: directory for the generated project
               (output will default to the default output directory set via --output-dir) <-- Create --output-dir argument
 
+## Optional arguments
+```
+   OPTIONS:
+   --gui-output: set the vms to spawn to the screen
+              (defaults to false for headless/server environments)
+   --memory-per-vm: set the amount of ram to be designated to each machine
+              (cannot be set with --total-memory)
+   --total-memory: set the total/maximum amount of ram to be designated to all machines
+              (cannot be set with --memory-per-vm)
+   --max-cpu-cores: set the maximum amount of virtual processors
+              (usually should not be greater then half the number of virtual processors)
+   --max-cpu-usage: set the maximum usage of each processor running on the virtual machine
+              (number from 0-100, default will be set to 100%)
+
 command
    --help, -h: shows this usage information
 
