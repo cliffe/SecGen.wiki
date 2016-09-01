@@ -1,6 +1,8 @@
 ## Table of Contents
 [Simple usage](#simple-usage)  
 [Main arguments](#main-arguments)  
+[Optional arguments](#optional-arguments)  
+[Main commands](#main-commands)  
 [In development](#in-development)  
 
 ## Simple usage
