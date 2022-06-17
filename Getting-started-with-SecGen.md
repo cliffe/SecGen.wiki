@@ -33,6 +33,17 @@ gem install bundler
 bundle install  
 ```
 
+## Create necessary vbox directory
+
+When creating a virtual machine, VirtualBox will need to have a file with which to generate IP addresses:
+```
+cd /etc/
+sudo mkdir vbox
+cd vbox
+# Create a file called networks.conf within this folder that contains the following
+* 0.0.0.0/0 ::/0
+```
+
 ## Running SecGen  
 When all software prerequisites have been installed you can run SecGen with the following command:  
 ```
